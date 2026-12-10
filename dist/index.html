@@ -6,7 +6,8 @@
 <title>Bastos & Barros Advocacia · Lisbeth Bastos · Águas Claras, DF</title>
 <meta name="description" content="Lisbeth Bastos, advogada com mais de 30 anos de experiência em Direito Civil, Administrativo, Família, Compliance, Empresarial e Societário. Bastos & Barros Advocacia, Águas Claras – DF.">
 <meta name="theme-color" content="#0b0a09">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -78,6 +79,24 @@ header.nav.solid{background:rgba(11,10,9,.78);backdrop-filter:blur(14px);-webkit
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
 .brand{display:flex;align-items:center;gap:14px}
 .mono{width:46px;height:46px;flex:none}
+/* logo: alpha mask filled with living gold */
+.logo{display:block;flex:none;background:linear-gradient(115deg,#8a6a33 0%,#c9a052 28%,#f3dca4 46%,#c9a052 60%,#8a6a33 100%);background-size:250% 100%;background-position:100% 0;
+  -webkit-mask:var(--src) center/contain no-repeat;mask:var(--src) center/contain no-repeat;transition:background-position 1.6s var(--ease)}
+.logo.emblem{--src:url(img/logo-emblema.webp);aspect-ratio:480/510}
+.logo.full{--src:url(img/logo-completa.webp);aspect-ratio:900/819}
+.brand:hover .logo,.logo.shine{background-position:0 0}
+.nav .logo{height:54px;transition:height .5s var(--ease),background-position 1.6s var(--ease)}
+.nav.solid .logo{height:44px}
+.brand .txt{border-left:1px solid var(--line);padding-left:14px}
+.final .logo{width:min(320px,62vw);margin:0 auto 10px;animation:sheen 6s ease-in-out infinite}
+@keyframes sheen{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+footer .logo{width:150px;margin:0 auto 26px}
+/* intro */
+#intro{position:fixed;inset:0;z-index:200;background:var(--ink);display:grid;place-items:center;transition:opacity .9s var(--ease),visibility .9s}
+#intro .logo{width:min(260px,52vw);opacity:0;transform:scale(.94);animation:introIn 1.3s .1s var(--ease) forwards,sheen 2.6s .3s ease-in-out}
+#intro.done{opacity:0;visibility:hidden}
+@keyframes introIn{to{opacity:1;transform:none}}
+.wm{position:absolute;pointer-events:none;opacity:.05;z-index:0}
 .brand b{display:block;font:500 19px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase}
 .brand small{display:block;font:500 8.5px/1 var(--sans);letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-top:6px}
 .nav ul{display:flex;gap:36px;list-style:none}
@@ -199,7 +218,7 @@ section.pad{padding:clamp(100px,14vw,180px) 0}
 
 /* ABOUT */
 .about{position:relative;overflow:hidden;background:radial-gradient(50% 60% at 25% 55%,rgba(201,163,92,.12),transparent 70%),var(--ink)}
-.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,100px);align-items:center}
+.about .wrap{position:relative;z-index:1;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,100px);align-items:center}
 .frame{position:relative;aspect-ratio:4/5}
 .frame .box{position:absolute;inset:8% 4% 0 12%;border:1px solid var(--gold);opacity:.5}
 .frame .fill{position:absolute;inset:16% 12% 0 4%;background:linear-gradient(170deg,#1c1813,#0e0c0a)}
@@ -293,7 +312,8 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
   .nav .wrap{height:70px}
   .nav .btn span{display:none}
   .nav .btn{padding:12px}
-  .brand b{font-size:15px}.mono{width:38px;height:38px}
+  .brand b{font-size:15px}.nav .logo{height:42px}.nav.solid .logo{height:38px}
+  .brand .txt{padding-left:10px}
   .hero-meta{gap:26px}
   .hero-meta div b{font-size:36px}
   .hero .ctas .btn{width:100%;justify-content:center}
@@ -306,6 +326,7 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
   .rail-hint{flex-direction:column;align-items:start}
 }
 @media (prefers-reduced-motion:reduce){
+  #intro{display:none}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv,.split .w>span,.portrait img{opacity:1!important;transform:none!important}
   .manifesto .photo img{clip-path:none!important}
@@ -314,6 +335,7 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true"><span class="logo full"></span></div>
 <div id="progress"></div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -343,8 +365,8 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 <header class="nav" id="nav">
   <div class="wrap">
     <a href="#top" class="brand" aria-label="Bastos & Barros — início">
-      <svg class="mono"><use href="#mono"/></svg>
-      <span><b>Bastos &amp; Barros</b><small>Advocacia · Águas Claras</small></span>
+      <span class="logo emblem" role="img" aria-label="Logo Bastos &amp; Barros Advocacia"></span>
+      <span class="txt"><b>Bastos &amp; Barros</b><small>Advocacia · Águas Claras</small></span>
     </a>
     <nav aria-label="Principal"><ul>
       <li><a href="#atuacao">Atuação</a></li>
@@ -477,6 +499,7 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 
 <!-- ABOUT -->
 <section class="pad about" id="sobre">
+  <span class="logo emblem wm" aria-hidden="true" style="width:min(560px,70vw);right:-6%;top:8%"></span>
   <div class="wrap">
     <div class="frame rv rv-l">
       <div class="box"></div><div class="fill"></div>
@@ -521,7 +544,7 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
   <svg class="shards" aria-hidden="true"><use href="#shards"/></svg>
   <svg class="shards r" aria-hidden="true"><use href="#shards"/></svg>
   <div class="wrap" style="position:relative;z-index:2">
-    <svg class="mono rv" style="width:64px;height:64px;margin:0 auto"><use href="#mono"/></svg>
+    <span class="logo full rv" role="img" aria-label="Bastos &amp; Barros Advocacia"></span>
     <h2 class="split">Vamos conversar sobre <em>o seu caso?</em></h2>
     <p class="lead rv" style="--d:2">Uma conversa franca é o primeiro passo para entender seus direitos e decidir com segurança.</p>
     <div class="ctas rv" style="--d:3">
@@ -539,7 +562,7 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 
 <footer>
   <div class="wrap">
-    <a href="#top" class="brand"><svg class="mono"><use href="#mono"/></svg><span><b>Bastos &amp; Barros</b><small>Advocacia</small></span></a>
+    <a href="#top" aria-label="Voltar ao início"><span class="logo emblem" style="width:96px" role="img" aria-label="Logo Bastos &amp; Barros"></span></a>
     <p>Lisbeth Bastos · Advogada · OAB/DF 13.810 · Águas Claras, Distrito Federal</p>
     <p>Conteúdo de caráter exclusivamente informativo, em conformidade com o Código de Ética e Disciplina da OAB. Não constitui consulta jurídica nem promessa de resultado.</p>
     <p>© <span id="yr"></span> Bastos &amp; Barros Advocacia</p>
@@ -550,6 +573,8 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 
 <script>
 (() => {
+const intro=document.getElementById("intro");
+if(sessionStorage.getItem("bbIntro")){intro.remove();}else{sessionStorage.setItem("bbIntro",1);addEventListener("load",()=>setTimeout(()=>{intro.classList.add("done");setTimeout(()=>intro.remove(),1000)},1500));setTimeout(()=>intro.classList.add("done"),4000);}
 const WA = t => "https://wa.me/5561984011331?text=" + encodeURIComponent(t);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 

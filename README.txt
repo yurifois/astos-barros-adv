@@ -54,3 +54,8 @@ Playfair Display + Manrope, retratos recortados (fundo removido com rembg),
 retrato do olhar em tratamento moody com rim light dourado, seis frentes de
 atuação em painel interativo, cards "O Direito mudou", método em linha do tempo,
 FAQ e CTAs para WhatsApp. Arquivos: dist/index.html, dist/img/, dist/favicon.svg.
+
+LOGO (10/12/2026)
+Logo oficial recortada com fundo transparente (img/logo-emblema.webp e img/logo-completa.webp),
+aplicada como máscara com brilho dourado: abertura, menu, marca d'água em "Sobre", chamada final,
+rodapé e favicon.
