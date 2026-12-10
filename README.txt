@@ -59,3 +59,8 @@ LOGO (10/12/2026)
 Logo oficial recortada com fundo transparente (img/logo-emblema.webp e img/logo-completa.webp),
 aplicada como máscara com brilho dourado: abertura, menu, marca d'água em "Sobre", chamada final,
 rodapé e favicon.
+
+PALETA AZUL-MARINHO (10/12/2026)
+Azul-marinho, creme e dourado a partir das artes do escritório: seções creme alternadas,
+colunas jônicas e balança em gravura, molduras duplas de cantos côncavos, ornamentos,
+Playfair Display 600 + Inter. Novo retrato da seção Sobre com recorte corrigido.

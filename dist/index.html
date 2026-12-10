@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bastos & Barros Advocacia · Lisbeth Bastos · Águas Claras, DF</title>
 <meta name="description" content="Lisbeth Bastos, advogada com mais de 30 anos de experiência em Direito Civil, Administrativo, Família, Compliance, Empresarial e Societário. Bastos & Barros Advocacia, Águas Claras – DF.">
-<meta name="theme-color" content="#0b0a09">
+<meta name="theme-color" content="#13213d">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/lisbeth-hero.webp">
 <style>
 :root{
-  --ink:#0b0a09; --ink-2:#12100e; --ink-3:#1a1714; --line:rgba(214,178,112,.22);
-  --gold:#c9a35c; --gold-2:#e8cd92; --gold-3:#8a6a33;
-  --ivory:#efe7da; --muted:#a59b8c; --navy:#1f2a55;
-  --serif:"Playfair Display",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+  --ink:#13213d; --ink-2:#0f1b33; --ink-3:#1a2b4d; --deep:#0e172a; --line:rgba(201,160,82,.3); --paper:#f4efe4; --navy-t:#13213d;
+  --gold:#c9a052; --gold-2:#e2c27f; --gold-3:#8f6b2e;
+  --ivory:#f4efe4; --muted:#aab3c5; --navy:#1f2a55;
+  --serif:"Playfair Display",Georgia,serif; --sans:"Inter","Manrope",system-ui,sans-serif;
   --ease:cubic-bezier(.22,1,.36,1);
   --wrap:min(1240px,92vw);
 }
@@ -38,20 +38,21 @@ body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:100
 @keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
 
 /* type */
-.eyebrow{font:500 11px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 .eyebrow.box{display:inline-block;border:1px solid var(--line);padding:9px 14px}
 h1,h2,h3,b{font-variant-numeric:lining-nums}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.01em}
 h1{font-size:clamp(40px,4.9vw,76px)}
 h2{font-size:clamp(34px,4.3vw,62px)}
 h3{font-size:clamp(26px,2.4vw,34px)}
-em,.it{font-style:italic;color:var(--gold-2)}
+h1,h2{color:var(--gold-2)}
+em,.it{font-style:italic;color:var(--ivory);font-weight:500}
 .lead{font-size:clamp(16px,1.25vw,18px);color:var(--muted);max-width:34em;font-weight:300}
 .rule{width:56px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:28px 0}
 
 /* buttons */
 .btn{--x:0px;--y:0px;position:relative;display:inline-flex;align-items:center;gap:14px;padding:18px 28px;
-  font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);
+  font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--navy-t);
   background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,var(--gold-3));border-radius:2px;
   transform:translate(var(--x),var(--y));transition:transform .4s var(--ease),box-shadow .4s var(--ease);
   box-shadow:0 10px 40px -12px rgba(201,163,92,.55);overflow:hidden;isolation:isolate}
@@ -75,7 +76,7 @@ em,.it{font-style:italic;color:var(--gold-2)}
 /* progress + nav */
 #progress{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--gold-3),var(--gold-2));z-index:60}
 header.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .5s,backdrop-filter .5s,border-color .5s;border-bottom:1px solid transparent}
-header.nav.solid{background:rgba(11,10,9,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+header.nav.solid{background:rgba(15,27,51,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
 .brand{display:flex;align-items:center;gap:14px}
 .mono{width:46px;height:46px;flex:none}
@@ -107,7 +108,7 @@ footer .logo{width:150px;margin:0 auto 26px}
 
 /* HERO */
 .hero{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;padding:120px 0 40px;
-  background:radial-gradient(60% 70% at 72% 45%,rgba(201,163,92,.16),transparent 70%),radial-gradient(40% 50% at 80% 100%,rgba(31,42,85,.35),transparent 70%),var(--ink)}
+  background:radial-gradient(60% 70% at 72% 45%,rgba(201,163,92,.16),transparent 70%),radial-gradient(40% 50% at 80% 100%,rgba(40,64,120,.45),transparent 70%),var(--ink)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
 .hero h1 .l2{display:block;padding-left:.9em}
 .hero .lead{margin-top:6px}
@@ -143,12 +144,12 @@ footer .logo{width:150px;margin:0 auto 26px}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* MANIFESTO (moody eye) */
-.manifesto{position:relative;min-height:115vh;display:grid;align-items:center;overflow:hidden;background:#080706}
+.manifesto{position:relative;min-height:115vh;display:grid;align-items:center;overflow:hidden;background:var(--deep)}
 .manifesto .photo{position:absolute;inset:0 auto 0 0;width:62%;overflow:hidden}
 .manifesto .photo img{width:100%;height:118%;object-fit:cover;object-position:30% 40%;will-change:transform;
   clip-path:inset(0 100% 0 0);transition:clip-path 2.2s var(--ease)}
 .manifesto.in .photo img{clip-path:inset(0 0 0 0)}
-.manifesto .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 40%,#080706 98%),linear-gradient(0deg,#080706,transparent 25%,transparent 80%,#080706)}
+.manifesto .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 40%,var(--deep) 98%),linear-gradient(0deg,var(--deep),transparent 25%,transparent 80%,#080706)}
 .manifesto .eye-glint{position:absolute;left:18%;top:36%;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(232,205,146,.22),transparent 65%);mix-blend-mode:screen;animation:breath 5s ease-in-out infinite;pointer-events:none}
 @keyframes breath{50%{opacity:.35;transform:scale(1.15)}}
 .manifesto .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end}
@@ -221,7 +222,7 @@ section.pad{padding:clamp(100px,14vw,180px) 0}
 .about .wrap{position:relative;z-index:1;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,100px);align-items:center}
 .frame{position:relative;aspect-ratio:4/5}
 .frame .box{position:absolute;inset:8% 4% 0 12%;border:1px solid var(--gold);opacity:.5}
-.frame .fill{position:absolute;inset:16% 12% 0 4%;background:linear-gradient(170deg,#1c1813,#0e0c0a)}
+.frame .fill{position:absolute;inset:16% 12% 0 4%;background:linear-gradient(170deg,#1d3159,#0f1b33)}
 .frame img{position:absolute;inset:auto 0 0 0;width:100%;height:auto;will-change:transform;
   -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
 .frame .tag{position:absolute;left:-4%;top:18%;writing-mode:vertical-rl;transform:rotate(180deg);font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold)}
@@ -260,14 +261,14 @@ details[open] .ans{grid-template-rows:1fr}
 .final .shards.r{left:auto;right:0;transform:none}
 .contact{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:90px;text-align:left}
 .contact a,.contact div{background:var(--ink-2);padding:28px 30px;display:flex;gap:18px;align-items:center;transition:background .4s}
-.contact a:hover{background:#1b1712}
+.contact a:hover{background:var(--ink-3)}
 .contact svg{width:26px;height:26px;color:var(--gold);flex:none}
 .contact small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
 .contact b{font:500 19px/1.3 var(--serif);font-weight:500}
 
 footer{padding:56px 0 40px;border-top:1px solid var(--line);text-align:center}
 footer .brand{justify-content:center;margin-bottom:22px}
-footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
+footer p{font-size:12px;color:#7f8aa1;max-width:60em;margin:6px auto 0}
 
 /* floating whatsapp */
 .wa{position:fixed;right:22px;bottom:22px;z-index:55;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;
@@ -279,6 +280,43 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 @keyframes ping{to{transform:scale(1.6);opacity:0}}
 .wa span{position:absolute;right:74px;white-space:nowrap;background:var(--ink-3);border:1px solid var(--line);padding:9px 14px;font-size:12.5px;color:var(--ivory);opacity:0;transform:translateX(10px);transition:.4s var(--ease);pointer-events:none}
 .wa:hover span{opacity:1;transform:none}
+
+
+/* ===== paper sections (cream, like card 03) ===== */
+.light{--ink:#f4efe4;--ink-2:#efe8d9;--ink-3:#fbf8f1;--ivory:#13213d;--muted:#4d5870;--line:rgba(168,128,58,.38);--gold-2:#9a7531;
+  background:radial-gradient(70% 60% at 50% 40%,#faf6ee,transparent 70%),var(--paper);color:var(--ivory);position:relative;overflow:hidden}
+.light h1,.light h2{color:var(--navy-t)}
+.light em,.light .it{color:#a07a35}
+.light .btn.ghost{color:var(--navy-t);border-color:rgba(19,33,61,.25)}
+.light .btn.ghost:hover{border-color:var(--gold);color:#8f6b2e}
+.light .eyebrow{color:#a07a35}
+.light .apanel{background:linear-gradient(160deg,#fffdf8,#f3ecdd);box-shadow:0 30px 60px -40px rgba(19,33,61,.35)}
+.light .values span{color:var(--navy-t)}
+.light .alist .n{color:#a07a35}
+body::after{opacity:.035}
+/* ===== engravings ===== */
+.engr{position:absolute;pointer-events:none;z-index:0;color:var(--gold);opacity:.13}
+.engr.col{height:min(110%,980px);bottom:-4%;width:auto}
+.engr.col.l{left:max(-60px,-4vw)}
+.engr.col.r{right:max(-60px,-4vw);transform:scaleX(-1)}
+.light .engr{color:#13213d;opacity:.06}
+.engr.scale{left:50%;top:50%;width:min(760px,90vw);transform:translate(-50%,-50%);opacity:.07}
+.light .engr.scale{opacity:.06;color:#a07a35}
+.hero .wrap,.final .wrap,section.pad>.wrap{position:relative;z-index:1}
+/* ===== ornamental divider ===== */
+.orn{display:block;width:180px;height:16px;color:var(--gold);margin:26px 0}
+.center .orn,.final .orn{margin-inline:auto}
+/* ===== double frame with concave corners (from the cards) ===== */
+.framed{position:relative}
+.framed>svg.fr{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2}
+.framed>svg.fr path{fill:none;stroke:var(--gold);vector-effect:non-scaling-stroke}
+.framed>svg.fr path+path{opacity:.6}
+.apanel,.ins,.alert{border-color:transparent!important}
+.ins:hover{border-color:transparent}
+.final .card{position:relative;padding:clamp(60px,8vw,100px) clamp(20px,5vw,70px);max-width:980px;margin:0 auto}
+/* eyebrow numbering like '02 ▪ A CONSEQUÊNCIA' */
+.eyebrow .no{margin-right:.7em}
+.eyebrow .no::after{content:"";display:inline-block;width:5px;height:5px;background:currentColor;margin-left:.7em;vertical-align:middle;transform:translateY(-1px)}
 
 /* RESPONSIVE */
 @media (max-width:1024px){
@@ -302,11 +340,13 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
   .steps .track{display:none}
   .manifesto{min-height:auto;padding:0 0 100px}
   .manifesto .photo{position:relative;width:100%;height:78vh}
-  .manifesto .photo::after{background:linear-gradient(0deg,#080706 4%,transparent 45%)}
+  .manifesto .photo::after{background:linear-gradient(0deg,var(--deep) 4%,transparent 45%)}
   .manifesto .wrap{margin-top:-140px}
   .frame{max-width:520px;width:100%;margin:0 auto}
   .contact{grid-template-columns:1fr}
-  .hero .shards{width:52vw;opacity:.35}
+  .engr.col{opacity:.08}
+  .engr.col.l,.engr.col.r{display:none}
+  .hero .engr.col.r{display:block;right:-120px;height:70%}
 }
 @media (max-width:640px){
   .nav .wrap{height:70px}
@@ -351,9 +391,22 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
     <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.24-1.37A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.82.82-3.03-.2-.31a8.22 8.22 0 1 1 6.96 3.85Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.71-1.33.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.77 4.77 0 0 0 1 2.53 10.9 10.9 0 0 0 4.18 3.69c1.56.67 2.17.73 2.95.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
     <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></symbol>
     <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="col" viewBox="0 0 220 900"><g fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M8 40h204M8 52h204M14 64h192"/>
+      <path d="M20 64c-18 0-26 14-26 28s12 26 26 26 22-10 22-22-8-18-18-18-14 6-14 14 6 12 12 12"/>
+      <path d="M200 64c18 0 26 14 26 28s-12 26-26 26-22-10-22-22 8-18 18-18 14 6 14 14-6 12-12 12"/>
+      <path d="M42 96q68 22 136 0"/><path d="M48 112h124"/><path d="M56 124h108"/>
+      <path d="M52 130v680M168 130v680"/><path d="M73 138v664M94 138v664M115 138v664M136 138v664M157 138v664" stroke-width="1.4"/>
+      <path d="M44 810h132M36 826h148M28 842h164M20 862h180M12 884h196"/></g></symbol>
+    <symbol id="scale" viewBox="0 0 400 300"><g fill="currentColor" stroke="none">
+      <path d="M196 30h8v220h-8z"/><path d="M200 8l9 20h-18z"/><path d="M60 62q140-30 280 0v8q-140-28-280 0z"/>
+      <path d="M140 270h120v10H140zM170 255h60v15h-60z"/>
+      <path d="M64 70 22 170h4L66 74l40 96h4L68 70zM334 70l-42 100h4l40-96 40 96h4l-42-100z"/>
+      <path d="M8 170h116q-6 40-58 40T8 170zM276 170h116q-6 40-58 40t-58-40z"/></g></symbol>
+    <symbol id="orn" viewBox="0 0 180 16"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M0 8h66M114 8h66"/><path d="M90 2l6 6-6 6-6-6z" fill="currentColor"/><path d="M84 8c-6-6-12-6-16 0 4 5 10 5 16 0M96 8c6-6 12-6 16 0-4 5-10 5-16 0"/></g></symbol>
     <symbol id="shards" viewBox="0 0 720 320">
       <polygon points="720,40 260,320 720,320" fill="url(#gs)" opacity=".9"/>
-      <polygon points="720,40 470,320 720,320" fill="#0b0a09" opacity=".55"/>
+      <polygon points="720,40 470,320 720,320" fill="#13213d" opacity=".55"/>
       <polygon points="720,150 120,320 420,320" fill="url(#gs2)" opacity=".75"/>
       <polygon points="720,0 600,120 720,90" fill="url(#gs)" opacity=".5"/>
       <line x1="40" y1="318" x2="720" y2="120" stroke="#e8cd92" stroke-width=".8" opacity=".6"/>
@@ -385,7 +438,7 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
     <div>
       <p class="eyebrow box rv" style="--d:0">Advocacia consultiva e contenciosa · DF</p>
       <h1 class="split" style="margin-top:34px">Clareza jurídica para <span class="l2"><em>decisões que importam.</em></span></h1>
-      <div class="rule rv" style="--d:6"></div>
+      <svg class="orn rv" style="--d:6" aria-hidden="true"><use href="#orn"/></svg>
       <p class="lead rv" style="--d:7">Há mais de 30 anos, Lisbeth Bastos orienta pessoas, famílias e empresas em Direito Civil, Administrativo, Família, Compliance, Empresarial e Societário — com escuta atenta, estratégia e presença do início ao fim.</p>
       <div class="ctas rv" style="--d:8">
         <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20Dra.%20Lisbeth.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Falar com a advogada <svg><use href="#arrow"/></svg></a>
@@ -404,7 +457,8 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
       <div class="plaque rv rv-r" style="--d:10"><b>Lisbeth Bastos</b><span>OAB/DF 13.810</span></div>
     </div>
   </div>
-  <svg class="shards" aria-hidden="true"><use href="#shards"/></svg>
+  <svg class="engr col l" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
+  <svg class="engr col r" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
   <div class="scroll-cue"><i></i>Role</div>
 </section>
 
@@ -416,7 +470,7 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 
 <!-- MANIFESTO -->
 <section class="manifesto" id="manifesto">
-  <div class="photo"><img src="img/olhar.jpg" alt="Detalhe do rosto de Lisbeth Bastos, em luz baixa, com o olhar em destaque" loading="lazy" data-par="-0.12"></div>
+  <div class="photo"><img src="img/olhar-navy.jpg" alt="Detalhe do rosto de Lisbeth Bastos, em luz baixa, com o olhar em destaque" loading="lazy" data-par="-0.12"></div>
   <div class="eye-glint" aria-hidden="true"></div>
   <div class="wrap">
     <div class="copy">
@@ -429,19 +483,21 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 </section>
 
 <!-- AREAS -->
-<section class="pad" id="atuacao">
+<section class="pad light" id="atuacao">
+  <svg class="engr scale" viewBox="0 0 400 300" aria-hidden="true" style="top:22%"><use href="#scale"/></svg>
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow rv">Áreas de atuação</p>
+        <p class="eyebrow rv"><span class="no">01</span>Áreas de atuação</p>
         <h2 class="split" style="margin-top:22px">Cada questão pede <em>uma estratégia.</em></h2>
+        <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
       </div>
       <p class="lead rv" style="--d:2">Atuação consultiva, para prevenir conflitos, e contenciosa, para defender seus direitos — na esfera judicial, administrativa e extrajudicial.</p>
     </div>
 
     <div class="areas">
       <ul class="alist" id="alist"></ul>
-      <aside class="apanel" id="apanel" aria-live="polite">
+      <aside class="apanel framed" id="apanel" aria-live="polite">
         <div class="swap">
           <svg class="ico" id="pico" viewBox="0 0 48 48" aria-hidden="true"></svg>
           <p class="eyebrow" id="pnum"></p>
@@ -460,8 +516,9 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 <section class="insights pad" style="padding-block:110px">
   <div class="wrap rail-hint">
     <div>
-      <p class="eyebrow rv">O Direito mudou</p>
+      <p class="eyebrow rv"><span class="no">02</span>O Direito mudou</p>
       <h2 class="split" style="margin-top:20px">O que você <em>precisa saber</em> hoje.</h2>
+        <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
     </div>
     <div class="rail-btns rv" style="--d:2">
       <button aria-label="Anterior" data-dir="-1"><svg style="transform:scaleX(-1)"><use href="#arrow"/></svg></button>
@@ -469,21 +526,22 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
     </div>
   </div>
   <div class="rail" id="rail">
-    <article class="ins rv" style="--d:0"><div class="y">2024</div><h4>Divórcio e inventário em cartório, em mais situações</h4><p>Com a Resolução CNJ nº 571/2024, divórcios e inventários consensuais passaram a ser possíveis em cartório também em casos com filhos menores ou testamento, observadas as condições da norma. Guarda, convivência e alimentos seguem para o Judiciário. A presença de advogado continua obrigatória.</p><small>Família &amp; Sucessões</small></article>
-    <article class="ins rv" style="--d:1"><div class="y">2021</div><h4>Improbidade agora exige dolo</h4><p>A Lei nº 14.230/2021 reformou a Lei de Improbidade Administrativa: não há mais improbidade culposa. Para gestores e servidores, isso muda profundamente a estratégia de defesa.</p><small>Direito Administrativo</small></article>
-    <article class="ins rv" style="--d:2"><div class="y">2022</div><h4>Integridade virou critério de negócio</h4><p>O Decreto nº 11.129/2022 regulamenta a Lei Anticorrupção e define os parâmetros de avaliação de programas de integridade — um programa efetivo pode reduzir sanções aplicadas à empresa.</p><small>Compliance</small></article>
-    <article class="ins rv" style="--d:3"><div class="y">14.133</div><h4>Contratar com o poder público pede compliance</h4><p>A Nova Lei de Licitações exige programa de integridade do vencedor em contratações de grande vulto e o considera em critérios de desempate e na reabilitação de licitantes.</p><small>Licitações &amp; Contratos</small></article>
-    <article class="ins rv" style="--d:4"><div class="y">Sócios</div><h4>Acordo de sócios evita disputas longas</h4><p>Sem regras claras de saída, morte ou divergência entre sócios, a apuração de haveres tende a virar litígio. Um acordo bem desenhado define critérios, prazos e governança antes do conflito.</p><small>Societário</small></article>
+    <article class="ins framed rv" style="--d:0"><div class="y">2024</div><h4>Divórcio e inventário em cartório, em mais situações</h4><p>Com a Resolução CNJ nº 571/2024, divórcios e inventários consensuais passaram a ser possíveis em cartório também em casos com filhos menores ou testamento, observadas as condições da norma. Guarda, convivência e alimentos seguem para o Judiciário. A presença de advogado continua obrigatória.</p><small>Família &amp; Sucessões</small></article>
+    <article class="ins framed rv" style="--d:1"><div class="y">2021</div><h4>Improbidade agora exige dolo</h4><p>A Lei nº 14.230/2021 reformou a Lei de Improbidade Administrativa: não há mais improbidade culposa. Para gestores e servidores, isso muda profundamente a estratégia de defesa.</p><small>Direito Administrativo</small></article>
+    <article class="ins framed rv" style="--d:2"><div class="y">2022</div><h4>Integridade virou critério de negócio</h4><p>O Decreto nº 11.129/2022 regulamenta a Lei Anticorrupção e define os parâmetros de avaliação de programas de integridade — um programa efetivo pode reduzir sanções aplicadas à empresa.</p><small>Compliance</small></article>
+    <article class="ins framed rv" style="--d:3"><div class="y">14.133</div><h4>Contratar com o poder público pede compliance</h4><p>A Nova Lei de Licitações exige programa de integridade do vencedor em contratações de grande vulto e o considera em critérios de desempate e na reabilitação de licitantes.</p><small>Licitações &amp; Contratos</small></article>
+    <article class="ins framed rv" style="--d:4"><div class="y">Sócios</div><h4>Acordo de sócios evita disputas longas</h4><p>Sem regras claras de saída, morte ou divergência entre sócios, a apuração de haveres tende a virar litígio. Um acordo bem desenhado define critérios, prazos e governança antes do conflito.</p><small>Societário</small></article>
   </div>
 </section>
 
 <!-- METHOD -->
-<section class="pad method" id="metodo">
+<section class="pad method" id="metodo" style="position:relative;overflow:hidden">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow rv">Como trabalhamos</p>
+        <p class="eyebrow rv"><span class="no">03</span>Como trabalhamos</p>
         <h2 class="split" style="margin-top:22px">Do primeiro contato <em>à solução.</em></h2>
+        <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
       </div>
       <p class="lead rv" style="--d:2">Um caminho claro, para que você saiba sempre em que ponto está — e quais são os próximos passos.</p>
     </div>
@@ -498,17 +556,18 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 </section>
 
 <!-- ABOUT -->
-<section class="pad about" id="sobre">
+<section class="pad about light" id="sobre">
   <span class="logo emblem wm" aria-hidden="true" style="width:min(560px,70vw);right:-6%;top:8%"></span>
   <div class="wrap">
     <div class="frame rv rv-l">
       <div class="box"></div><div class="fill"></div>
-      <img src="img/lisbeth-retrato.webp" alt="Retrato de Lisbeth Bastos, de braços cruzados, vestindo preto" width="900" height="1129" loading="lazy" data-par="-0.06">
+      <img src="img/lisbeth-retrato.webp" alt="Retrato de Lisbeth Bastos, de braços cruzados, vestindo preto" width="900" height="1228" loading="lazy" data-par="-0.06">
       <span class="tag">Lisbeth Bastos · OAB/DF 13.810</span>
     </div>
     <div class="bio">
-      <p class="eyebrow rv">Quem conduz o seu caso</p>
+      <p class="eyebrow rv"><span class="no">04</span>Quem conduz o seu caso</p>
       <h2 class="split" style="margin-top:22px">Lisbeth Bastos <span class="it">três décadas de Direito.</span></h2>
+        <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
       <p class="rv" style="--d:2">Advogada com mais de 30 anos de experiência, Lisbeth Bastos construiu uma atuação ampla e sólida em Direito Civil, Administrativo, Família, Compliance, Empresarial e Societário — o que permite enxergar cada caso por inteiro, inclusive onde as áreas se cruzam.</p>
       <p class="rv" style="--d:3">Presente nos debates da advocacia do Distrito Federal, alia experiência técnica a um atendimento próximo e humano: cada cliente é recebido pessoalmente, ouvido com atenção e acompanhado de perto.</p>
       <div class="stats rv" style="--d:4">
@@ -525,8 +584,9 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 <section class="pad" id="duvidas">
   <div class="wrap faq-grid">
     <div>
-      <p class="eyebrow rv">Dúvidas frequentes</p>
+      <p class="eyebrow rv"><span class="no">05</span>Dúvidas frequentes</p>
       <h2 class="split" style="margin-top:22px">Antes da <em>primeira conversa.</em></h2>
+        <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
       <p class="lead rv" style="--d:2;margin-top:24px">Não encontrou sua dúvida? Envie uma mensagem — respondemos pessoalmente.</p>
     </div>
     <div class="rv" style="--d:1">
@@ -541,15 +601,19 @@ footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
 
 <!-- FINAL CTA -->
 <section class="final">
-  <svg class="shards" aria-hidden="true"><use href="#shards"/></svg>
-  <svg class="shards r" aria-hidden="true"><use href="#shards"/></svg>
+  <svg class="engr col l" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
+  <svg class="engr col r" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
+  <svg class="engr scale" viewBox="0 0 400 300" aria-hidden="true" style="top:34%"><use href="#scale"/></svg>
   <div class="wrap" style="position:relative;z-index:2">
+    <div class="card framed">
     <span class="logo full rv" role="img" aria-label="Bastos &amp; Barros Advocacia"></span>
     <h2 class="split">Vamos conversar sobre <em>o seu caso?</em></h2>
+    <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
     <p class="lead rv" style="--d:2">Uma conversa franca é o primeiro passo para entender seus direitos e decidir com segurança.</p>
     <div class="ctas rv" style="--d:3">
       <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20Dra.%20Lisbeth.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Chamar no WhatsApp</a>
       <a class="btn ghost mag" href="https://www.instagram.com/lisbethbastos/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg> @lisbethbastos</a>
+    </div>
     </div>
     <div class="contact rv" style="--d:4">
       <a href="https://wa.me/5561984011331" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span><small>WhatsApp</small><b>(61) 98401-1331</b></span></a>
@@ -716,6 +780,17 @@ rail.addEventListener("pointermove", e => { if (down) rail.scrollLeft = sl - (e.
 /* only one FAQ open */
 document.querySelectorAll("details").forEach(d => d.addEventListener("toggle", () => { if (d.open) document.querySelectorAll("details").forEach(o => o !== d && (o.open = false)); }));
 
+/* double frame with concave corners */
+const NS="http://www.w3.org/2000/svg";
+function framePath(w,h,i,r){return `M${i+r},${i}H${w-i-r}A${r},${r} 0 0 0 ${w-i},${i+r}V${h-i-r}A${r},${r} 0 0 0 ${w-i-r},${h-i}H${i+r}A${r},${r} 0 0 0 ${i},${h-i-r}V${i+r}A${r},${r} 0 0 0 ${i+r},${i}Z`}
+document.querySelectorAll(".framed").forEach(el=>{
+  const svg=document.createElementNS(NS,"svg"); svg.classList.add("fr"); svg.setAttribute("aria-hidden","true");
+  const p1=document.createElementNS(NS,"path"), p2=document.createElementNS(NS,"path"); svg.append(p1,p2); el.prepend(svg);
+  const big=el.classList.contains("card"), R1=big?26:18, gap=big?9:6;
+  const draw=()=>{const w=el.offsetWidth,h=el.offsetHeight; svg.setAttribute("viewBox",`0 0 ${w} ${h}`);
+    p1.setAttribute("d",framePath(w,h,.5,R1)); p2.setAttribute("d",framePath(w,h,gap,R1-gap+4));};
+  new ResizeObserver(draw).observe(el); draw();
+});
 document.getElementById("yr").textContent = new Date().getFullYear();
 })();
 </script>
