@@ -1,0 +1,8 @@
+FERRAMENTA: image_gen nativa, modo edição, transparent_background=true.
+Uso: background-extraction. Foram usadas as próprias imagens enviadas como alvos.
+
+RECORTE DA ABERTURA
+Use case: background-extraction. Edit target: the supplied portrait of Lisbeth Bastos in a navy blue suit. Remove the entire office background, furniture, desk and books, preserving ONLY the woman. Output an actual transparent PNG cutout for a professional law firm website. Preserve precisely her face, age, expression, skin texture, hairstyle, long hair strands, pearl necklace, navy suit, arms, hands, body shape and exact pose. Do not retouch, beautify, change features or recolor clothing. Retain the complete visible person with natural clean hair edges. No shadow baked into background, no text, no additional elements.
+
+RECORTE DA APRESENTAÇÃO
+Use case: background-extraction. Edit target: supplied photograph of Lisbeth Bastos in a black blouse with crossed arms. Remove the office, furniture, windows, plants and ALL background. Produce ONLY this exact woman as a real transparent PNG cutout. Preserve exact facial identity, smiling expression, age, hair, skin, black outfit, necklace, arms crossed pose and hands. No beautification, no face replacement, no smoothing, no new elements or text. Keep every visible part of the woman, professional clean edges especially fine long hair strands. Do not invent a different body. Actual transparency outside subject.
