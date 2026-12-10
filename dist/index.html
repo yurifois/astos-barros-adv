@@ -1,91 +1,698 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#171918">
-  <title>Bastos&Barros | Advocacia em Águas Claras</title>
-  <meta name="description" content="Bastos&Barros Advocacia em Águas Claras, DF. Conheça a atuação de Lisbeth Bastos em Direito Civil, Administrativo, Família, Compliance, Empresarial e Societário.">
-  <meta property="og:title" content="Bastos&Barros | Advocacia">
-  <meta property="og:description" content="Experiência para compreender. Clareza para orientar. Advocacia em Águas Claras, Distrito Federal.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bastos & Barros Advocacia · Lisbeth Bastos · Águas Claras, DF</title>
+<meta name="description" content="Lisbeth Bastos, advogada com mais de 30 anos de experiência em Direito Civil, Administrativo, Família, Compliance, Empresarial e Societário. Bastos & Barros Advocacia, Águas Claras – DF.">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/lisbeth-hero.webp">
+<style>
+:root{
+  --ink:#0b0a09; --ink-2:#12100e; --ink-3:#1a1714; --line:rgba(214,178,112,.22);
+  --gold:#c9a35c; --gold-2:#e8cd92; --gold-3:#8a6a33;
+  --ivory:#efe7da; --muted:#a59b8c; --navy:#1f2a55;
+  --serif:"Playfair Display",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --wrap:min(1240px,92vw);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--ivory);font:400 16px/1.7 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--gold);color:var(--ink)}
+.wrap{width:var(--wrap);margin-inline:auto}
+:focus-visible{outline:1px solid var(--gold-2);outline-offset:4px}
+
+/* film grain over everything */
+body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:100;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+
+/* type */
+.eyebrow{font:500 11px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.eyebrow.box{display:inline-block;border:1px solid var(--line);padding:9px 14px}
+h1,h2,h3,b{font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(40px,4.9vw,76px)}
+h2{font-size:clamp(34px,4.3vw,62px)}
+h3{font-size:clamp(26px,2.4vw,34px)}
+em,.it{font-style:italic;color:var(--gold-2)}
+.lead{font-size:clamp(16px,1.25vw,18px);color:var(--muted);max-width:34em;font-weight:300}
+.rule{width:56px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:28px 0}
+
+/* buttons */
+.btn{--x:0px;--y:0px;position:relative;display:inline-flex;align-items:center;gap:14px;padding:18px 28px;
+  font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);
+  background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,var(--gold-3));border-radius:2px;
+  transform:translate(var(--x),var(--y));transition:transform .4s var(--ease),box-shadow .4s var(--ease);
+  box-shadow:0 10px 40px -12px rgba(201,163,92,.55);overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .9s var(--ease);z-index:-1}
+.btn:hover::before{transform:translateX(120%)}
+.btn:hover{box-shadow:0 18px 60px -14px rgba(232,205,146,.75)}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .4s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn.ghost{background:transparent;color:var(--ivory);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold-2)}
+
+/* reveal system */
+.rv{opacity:0;transform:translateY(38px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--d,0)*110ms)}
+.rv.in{opacity:1;transform:none}
+.rv-l{transform:translateX(-50px)}.rv-r{transform:translateX(50px)}
+.rv-l.in,.rv-r.in{transform:none}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.split .w>span{display:inline-block;transform:translateY(105%);transition:transform 1.2s var(--ease);transition-delay:calc(var(--i)*70ms + 150ms)}
+.split.in .w>span{transform:none}
+
+/* progress + nav */
+#progress{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--gold-3),var(--gold-2));z-index:60}
+header.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .5s,backdrop-filter .5s,border-color .5s;border-bottom:1px solid transparent}
+header.nav.solid{background:rgba(11,10,9,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{display:flex;align-items:center;gap:14px}
+.mono{width:46px;height:46px;flex:none}
+.brand b{display:block;font:500 19px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase}
+.brand small{display:block;font:500 8.5px/1 var(--sans);letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.nav ul{display:flex;gap:36px;list-style:none}
+.nav ul a{font-size:13px;letter-spacing:.08em;color:var(--muted);position:relative;transition:color .3s}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav ul a:hover{color:var(--ivory)}.nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav .btn{padding:13px 20px;font-size:11px}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;padding:120px 0 40px;
+  background:radial-gradient(60% 70% at 72% 45%,rgba(201,163,92,.16),transparent 70%),radial-gradient(40% 50% at 80% 100%,rgba(31,42,85,.35),transparent 70%),var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.hero h1 .l2{display:block;padding-left:.9em}
+.hero .lead{margin-top:6px}
+.hero .ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
+.hero-meta{display:flex;gap:42px;margin-top:44px;padding-top:28px;border-top:1px solid var(--line);max-width:520px}
+.hero-meta div b{display:block;font:400 44px/1 var(--serif);color:var(--gold-2)}
+.hero-meta div>span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.portrait{position:relative;height:min(86svh,880px);display:flex;justify-content:center;align-items:flex-end}
+.portrait .halo{position:absolute;left:50%;top:44%;width:min(560px,90%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(circle,rgba(232,205,146,.28),rgba(201,163,92,.06) 55%,transparent 70%);filter:blur(6px)}
+.portrait svg.arc{position:absolute;left:50%;top:44%;width:min(600px,96%);transform:translate(-50%,-50%);overflow:visible}
+.arc circle{fill:none;stroke:url(#g1);stroke-width:1;stroke-dasharray:1900;stroke-dashoffset:1900;animation:draw 3.2s .5s var(--ease) forwards}
+.arc circle+circle{stroke-width:.6;opacity:.5;animation-delay:.9s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.portrait img{position:relative;height:100%;width:auto;object-fit:contain;object-position:bottom;
+  -webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 99%);mask-image:linear-gradient(180deg,#000 72%,transparent 99%);
+  filter:drop-shadow(0 30px 60px rgba(0,0,0,.6)) drop-shadow(18px 0 30px rgba(201,163,92,.12));
+  opacity:0;transform:translateY(40px) scale(.98);animation:rise 1.6s .2s var(--ease) forwards;will-change:transform}
+@keyframes rise{to{opacity:1;transform:none}}
+.plaque{position:absolute;right:-6px;bottom:16%;background:rgba(18,16,14,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);padding:18px 22px;max-width:230px;z-index:3}
+.plaque b{font:italic 400 24px/1.1 var(--serif);color:var(--ivory);display:block}
+.plaque span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block;margin-top:8px}
+.shards{position:absolute;inset:auto 0 0 auto;width:min(720px,70vw);z-index:1;pointer-events:none;opacity:.9}
+.scroll-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.scroll-cue i{width:1px;height:46px;background:linear-gradient(var(--gold),transparent);animation:cue 2.2s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;background:var(--ink-2);padding:22px 0}
+.marquee .track{display:flex;width:max-content;animation:mq 38s linear infinite}
+.marquee span{font:italic 400 clamp(22px,2.4vw,32px)/1 var(--serif);color:var(--ivory);padding:0 34px;white-space:nowrap;display:flex;align-items:center;gap:68px}
+.marquee span::after{content:"";width:7px;height:7px;transform:rotate(45deg);border:1px solid var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* MANIFESTO (moody eye) */
+.manifesto{position:relative;min-height:115vh;display:grid;align-items:center;overflow:hidden;background:#080706}
+.manifesto .photo{position:absolute;inset:0 auto 0 0;width:62%;overflow:hidden}
+.manifesto .photo img{width:100%;height:118%;object-fit:cover;object-position:30% 40%;will-change:transform;
+  clip-path:inset(0 100% 0 0);transition:clip-path 2.2s var(--ease)}
+.manifesto.in .photo img{clip-path:inset(0 0 0 0)}
+.manifesto .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 40%,#080706 98%),linear-gradient(0deg,#080706,transparent 25%,transparent 80%,#080706)}
+.manifesto .eye-glint{position:absolute;left:18%;top:36%;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(232,205,146,.22),transparent 65%);mix-blend-mode:screen;animation:breath 5s ease-in-out infinite;pointer-events:none}
+@keyframes breath{50%{opacity:.35;transform:scale(1.15)}}
+.manifesto .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end}
+.manifesto .copy{max-width:560px}
+.manifesto blockquote{font:400 clamp(32px,4vw,56px)/1.12 var(--serif);margin:26px 0 34px}
+.manifesto p{color:var(--muted);font-weight:300;max-width:30em}
+.manifesto .sig{margin-top:34px;font:italic 400 30px/1 var(--serif);color:var(--gold-2)}
+
+/* AREAS — interactive index */
+section.pad{padding:clamp(100px,14vw,180px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:72px}
+.sec-head .lead{justify-self:end}
+.areas{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:start}
+.alist{list-style:none;border-top:1px solid var(--line)}
+.alist li{border-bottom:1px solid var(--line)}
+.alist button{width:100%;display:grid;grid-template-columns:56px 1fr 30px;align-items:center;gap:12px;padding:28px 0;text-align:left;position:relative;transition:padding .6s var(--ease)}
+.alist button::before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:linear-gradient(90deg,var(--gold),var(--gold-2));transform:scaleX(0);transform-origin:left;transition:transform .8s var(--ease)}
+.alist .n{font:500 12px/1 var(--sans);letter-spacing:.2em;color:var(--gold-3);transition:color .4s}
+.alist .t{font:400 clamp(24px,2.9vw,42px)/1.1 var(--serif);color:var(--muted);transition:color .5s,transform .6s var(--ease)}
+.alist .plus{width:22px;height:22px;position:relative;justify-self:end}
+.alist .plus::before,.alist .plus::after{content:"";position:absolute;inset:50% 0 auto;height:1px;background:var(--gold);transition:transform .5s var(--ease)}
+.alist .plus::after{transform:rotate(90deg)}
+.alist li.on button::before,.alist button:hover::before{transform:scaleX(1)}
+.alist li.on .t,.alist button:hover .t{color:var(--ivory);transform:translateX(10px)}
+.alist li.on .n{color:var(--gold-2)}
+.alist li.on .plus::after{transform:rotate(0)}
+.alist .mobile-body{display:none}
+.apanel{position:sticky;top:110px;min-height:520px;border:1px solid var(--line);background:linear-gradient(160deg,var(--ink-3),var(--ink-2) 60%);padding:clamp(28px,3.4vw,48px);overflow:hidden}
+.apanel::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,70%) var(--my,0%),rgba(201,163,92,.14),transparent 60%);pointer-events:none}
+.apanel .ico{width:52px;height:52px;color:var(--gold-2);margin-bottom:28px}
+.apanel h3{margin-bottom:16px}
+.apanel p{color:var(--muted);font-weight:300}
+.apanel ul{list-style:none;margin-top:28px;display:grid;gap:14px}
+.apanel li{display:grid;grid-template-columns:18px 1fr;gap:12px;font-size:15px;line-height:1.55}
+.apanel li::before{content:"";width:6px;height:6px;margin-top:9px;transform:rotate(45deg);background:var(--gold)}
+.apanel .law{margin-top:30px;padding-top:20px;border-top:1px dashed var(--line);font-size:12px;letter-spacing:.06em;color:var(--gold)}
+.apanel .swap{transition:opacity .45s var(--ease),transform .6s var(--ease)}
+.apanel.out .swap{opacity:0;transform:translateY(16px)}
+.panel-cta{margin-top:30px}
+
+/* INSIGHTS horizontal */
+.insights{background:var(--ink-2);border-block:1px solid var(--line);overflow:hidden}
+.rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(4vw,calc((100vw - 1240px)/2)) 30px;scrollbar-width:thin;scrollbar-color:var(--gold-3) transparent;cursor:grab}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+.ins{flex:0 0 min(420px,82vw);scroll-snap-align:start;border:1px solid var(--line);padding:36px 32px;background:var(--ink);position:relative;transition:border-color .5s,transform .6s var(--ease)}
+.ins:hover{border-color:var(--gold);transform:translateY(-6px)}
+.ins .y{font:400 64px/1 var(--serif);color:transparent;-webkit-text-stroke:1px var(--gold)}
+.ins h4{font:500 22px/1.25 var(--serif);margin:22px 0 12px;color:var(--ivory)}
+.ins p{font-size:14.5px;color:var(--muted);font-weight:300}
+.ins small{display:block;margin-top:20px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.rail-hint{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px}
+.rail-btns{display:flex;gap:10px}
+.rail-btns button{width:52px;height:52px;border:1px solid var(--line);display:grid;place-items:center;transition:border-color .3s,background .3s}
+.rail-btns button:hover{border-color:var(--gold);background:rgba(201,163,92,.08)}
+.rail-btns svg{width:18px;height:18px}
+
+/* METHOD */
+.method{position:relative}
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:80px}
+.steps .track{position:absolute;left:0;right:0;top:27px;height:1px;background:var(--line)}
+.steps .track i{position:absolute;inset:0;background:linear-gradient(90deg,var(--gold-3),var(--gold-2));transform-origin:left;transform:scaleX(var(--p,0))}
+.step{position:relative}
+.step .dot{width:56px;height:56px;border-radius:50%;border:1px solid var(--line);background:var(--ink);display:grid;place-items:center;font:500 13px/1 var(--sans);letter-spacing:.1em;color:var(--gold-2);transition:border-color .6s,box-shadow .6s;position:relative;z-index:1}
+.step.lit .dot{border-color:var(--gold);box-shadow:0 0 0 6px rgba(201,163,92,.08),0 0 30px rgba(201,163,92,.35)}
+.step h4{font:400 30px/1.1 var(--serif);margin:28px 0 12px}
+.step p{font-size:15px;color:var(--muted);font-weight:300;max-width:22em}
+
+/* ABOUT */
+.about{position:relative;overflow:hidden;background:radial-gradient(50% 60% at 25% 55%,rgba(201,163,92,.12),transparent 70%),var(--ink)}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,100px);align-items:center}
+.frame{position:relative;aspect-ratio:4/5}
+.frame .box{position:absolute;inset:8% 4% 0 12%;border:1px solid var(--gold);opacity:.5}
+.frame .fill{position:absolute;inset:16% 12% 0 4%;background:linear-gradient(170deg,#1c1813,#0e0c0a)}
+.frame img{position:absolute;inset:auto 0 0 0;width:100%;height:auto;will-change:transform;
+  -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
+.frame .tag{position:absolute;left:-4%;top:18%;writing-mode:vertical-rl;transform:rotate(180deg);font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold)}
+.about h2 .it{display:block}
+.about .bio p{color:var(--muted);font-weight:300;margin-top:18px;max-width:36em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:46px;border-top:1px solid var(--line)}
+.stats div{padding:26px 18px 0 0}
+.stats div+div{padding-left:22px;border-left:1px solid var(--line)}
+.stats b{font:400 clamp(40px,4vw,56px)/1 var(--serif);color:var(--gold-2)}
+.stats div>span{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.values{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.values span{border:1px solid var(--line);padding:9px 16px;font-size:12.5px;letter-spacing:.06em;color:var(--ivory);transition:border-color .3s,background .3s}
+.values span:hover{border-color:var(--gold);background:rgba(201,163,92,.08)}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,100px)}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:26px 0;font:400 clamp(21px,1.9vw,26px)/1.25 var(--serif);transition:color .3s}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--gold-2)}
+summary i{flex:none;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:transform .5s var(--ease),border-color .3s}
+summary i::before{content:"";width:8px;height:8px;border-right:1px solid var(--gold);border-bottom:1px solid var(--gold);transform:translateY(-2px) rotate(45deg)}
+details[open] summary i{transform:rotate(180deg);border-color:var(--gold)}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+details[open] .ans{grid-template-rows:1fr}
+.ans>div{overflow:hidden}
+.ans p{padding:0 50px 28px 0;color:var(--muted);font-weight:300}
+
+/* FINAL CTA */
+.final{position:relative;overflow:hidden;text-align:center;padding:clamp(120px,16vw,200px) 0;background:radial-gradient(50% 70% at 50% 100%,rgba(201,163,92,.2),transparent 70%),var(--ink-2);border-top:1px solid var(--line)}
+.final h2{font-size:clamp(40px,5.6vw,84px);max-width:12em;margin:24px auto 22px}
+.final .lead{margin:0 auto 44px}
+.final .ctas{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.final .shards{left:0;right:auto;transform:scaleX(-1);opacity:.55;width:min(520px,60vw)}
+.final .shards.r{left:auto;right:0;transform:none}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:90px;text-align:left}
+.contact a,.contact div{background:var(--ink-2);padding:28px 30px;display:flex;gap:18px;align-items:center;transition:background .4s}
+.contact a:hover{background:#1b1712}
+.contact svg{width:26px;height:26px;color:var(--gold);flex:none}
+.contact small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.contact b{font:500 19px/1.3 var(--serif);font-weight:500}
+
+footer{padding:56px 0 40px;border-top:1px solid var(--line);text-align:center}
+footer .brand{justify-content:center;margin-bottom:22px}
+footer p{font-size:12px;color:#6f675c;max-width:60em;margin:6px auto 0}
+
+/* floating whatsapp */
+.wa{position:fixed;right:22px;bottom:22px;z-index:55;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--ink);box-shadow:0 12px 40px -8px rgba(201,163,92,.6);
+  transform:scale(0);transition:transform .6s var(--ease)}
+.wa.show{transform:scale(1)}
+.wa svg{width:28px;height:28px}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--gold);animation:ping 2.4s infinite}
+@keyframes ping{to{transform:scale(1.6);opacity:0}}
+.wa span{position:absolute;right:74px;white-space:nowrap;background:var(--ink-3);border:1px solid var(--line);padding:9px 14px;font-size:12.5px;color:var(--ivory);opacity:0;transform:translateX(10px);transition:.4s var(--ease);pointer-events:none}
+.wa:hover span{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media (max-width:1024px){
+  .nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr}
+  .portrait{order:-1;height:62svh;margin-top:-10px}
+  .hero{padding-top:96px}
+  .plaque{right:4%;bottom:8%}
+  .hero h1 .l2{padding-left:0}
+  .sec-head,.about .wrap,.faq-grid{grid-template-columns:1fr}
+  .sec-head .lead{justify-self:start}
+  .areas{grid-template-columns:1fr}
+  .apanel{display:none}
+  .alist .mobile-body{display:block;overflow:hidden;max-height:0;transition:max-height .7s var(--ease)}
+  .alist li.on .mobile-body{max-height:900px}
+  .mobile-body .inner{padding:0 0 30px 68px;color:var(--muted);font-weight:300;font-size:15px}
+  .mobile-body ul{list-style:none;margin-top:14px;display:grid;gap:10px}
+  .mobile-body li{border:0;padding-left:18px;position:relative;color:var(--ivory)}
+  .mobile-body li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+  .steps{grid-template-columns:1fr 1fr;row-gap:50px}
+  .steps .track{display:none}
+  .manifesto{min-height:auto;padding:0 0 100px}
+  .manifesto .photo{position:relative;width:100%;height:78vh}
+  .manifesto .photo::after{background:linear-gradient(0deg,#080706 4%,transparent 45%)}
+  .manifesto .wrap{margin-top:-140px}
+  .frame{max-width:520px;width:100%;margin:0 auto}
+  .contact{grid-template-columns:1fr}
+  .hero .shards{width:52vw;opacity:.35}
+}
+@media (max-width:640px){
+  .nav .wrap{height:70px}
+  .nav .btn span{display:none}
+  .nav .btn{padding:12px}
+  .brand b{font-size:15px}.mono{width:38px;height:38px}
+  .hero-meta{gap:26px}
+  .hero-meta div b{font-size:36px}
+  .hero .ctas .btn{width:100%;justify-content:center}
+  .steps{grid-template-columns:1fr}
+  .alist button{grid-template-columns:40px 1fr 24px;padding:22px 0}
+  .mobile-body .inner{padding-left:52px}
+  .stats div{padding-right:8px}.stats div+div{padding-left:12px}
+  .ans p{padding-right:0}
+  .scroll-cue{display:none}
+  .rail-hint{flex-direction:column;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv,.split .w>span,.portrait img{opacity:1!important;transform:none!important}
+  .manifesto .photo img{clip-path:none!important}
+  .arc circle{stroke-dashoffset:0}
+}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio" aria-label="Bastos&Barros Advocacia, início"><span class="brand-symbol" aria-hidden="true">B<span>&</span>B</span><span class="brand-text">BASTOS<span>&</span>BARROS<small>ADVOCACIA</small></span></a>
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
-      <nav id="navigation" aria-label="Navegação principal"><a href="#atuacao">Áreas de atuação</a><a href="#lisbeth">Lisbeth Bastos</a><a href="#atendimento">Atendimento</a><a class="nav-contact" href="#contato">Entre em contato</a></nav>
+<div id="progress"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6a33"/><stop offset=".5" stop-color="#e8cd92"/><stop offset="1" stop-color="#8a6a33" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dca4"/><stop offset=".45" stop-color="#c9a35c"/><stop offset="1" stop-color="#3b2b12"/></linearGradient>
+    <linearGradient id="gs2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8cd92" stop-opacity=".85"/><stop offset="1" stop-color="#1a1209" stop-opacity=".2"/></linearGradient>
+    <symbol id="mono" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="30.5" fill="none" stroke="#c9a35c" stroke-width=".9" opacity=".75"/>
+      <text x="32" y="40.5" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="24" fill="#ecd9ae" letter-spacing="-1">B<tspan font-style="italic" font-size="15" fill="#c9a35c" dx="-3.2" dy="2">&amp;</tspan><tspan dx="-3" dy="-2">B</tspan></text>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.24-1.37A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.82.82-3.03-.2-.31a8.22 8.22 0 1 1 6.96 3.85Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.71-1.33.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.77 4.77 0 0 0 1 2.53 10.9 10.9 0 0 0 4.18 3.69c1.56.67 2.17.73 2.95.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="shards" viewBox="0 0 720 320">
+      <polygon points="720,40 260,320 720,320" fill="url(#gs)" opacity=".9"/>
+      <polygon points="720,40 470,320 720,320" fill="#0b0a09" opacity=".55"/>
+      <polygon points="720,150 120,320 420,320" fill="url(#gs2)" opacity=".75"/>
+      <polygon points="720,0 600,120 720,90" fill="url(#gs)" opacity=".5"/>
+      <line x1="40" y1="318" x2="720" y2="120" stroke="#e8cd92" stroke-width=".8" opacity=".6"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Bastos & Barros — início">
+      <svg class="mono"><use href="#mono"/></svg>
+      <span><b>Bastos &amp; Barros</b><small>Advocacia · Águas Claras</small></span>
+    </a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="#atuacao">Atuação</a></li>
+      <li><a href="#metodo">Método</a></li>
+      <li><a href="#sobre">Lisbeth Bastos</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+    </ul></nav>
+    <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20Dra.%20Lisbeth.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Agendar conversa</span></a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow box rv" style="--d:0">Advocacia consultiva e contenciosa · DF</p>
+      <h1 class="split" style="margin-top:34px">Clareza jurídica para <span class="l2"><em>decisões que importam.</em></span></h1>
+      <div class="rule rv" style="--d:6"></div>
+      <p class="lead rv" style="--d:7">Há mais de 30 anos, Lisbeth Bastos orienta pessoas, famílias e empresas em Direito Civil, Administrativo, Família, Compliance, Empresarial e Societário — com escuta atenta, estratégia e presença do início ao fim.</p>
+      <div class="ctas rv" style="--d:8">
+        <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20Dra.%20Lisbeth.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Falar com a advogada <svg><use href="#arrow"/></svg></a>
+        <a class="btn ghost mag" href="#atuacao">Áreas de atuação</a>
+      </div>
+      <div class="hero-meta rv" style="--d:9">
+        <div><b><span class="count" data-to="30">0</span>+</b><span>anos de prática</span></div>
+        <div><b><span class="count" data-to="6">0</span></b><span>frentes do Direito</span></div>
+        <div><b>DF</b><span>presencial e online</span></div>
+      </div>
     </div>
-  </header>
-  <main id="conteudo">
-    <section class="hero" id="inicio" aria-labelledby="hero-title">
-      <div class="hero-light" aria-hidden="true"></div><div class="architecture" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow reveal">ADVOCACIA EM ÁGUAS CLARAS · DF</p>
-          <h1 id="hero-title" class="reveal">O Direito cuida<br>do que importa.<br><em>A sua história.</em></h1>
-          <p class="hero-description reveal">Orientação jurídica para suas decisões pessoais, familiares e empresariais. Com experiência, escuta e atenção a cada detalhe.</p>
-          <div class="hero-actions reveal"><a class="button button-gold" data-whatsapp href="https://wa.me/5561984011331" target="_blank" rel="noopener noreferrer"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Conversar pelo WhatsApp</a><a class="text-link" href="#atuacao">Conheça nossa atuação</a></div>
-          <div class="hero-footnote reveal"><span class="fine-line"></span>Direito com responsabilidade. Relações com confiança.</div>
+    <div class="portrait" id="portrait">
+      <div class="halo"></div>
+      <svg class="arc" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="262"/></svg>
+      <img src="img/lisbeth-hero.webp" alt="Lisbeth Bastos, advogada, de terno azul-marinho e colar de pérolas" width="1000" height="2001" data-depth="12">
+      <div class="plaque rv rv-r" style="--d:10"><b>Lisbeth Bastos</b><span>OAB/DF 13.810</span></div>
+    </div>
+  </div>
+  <svg class="shards" aria-hidden="true"><use href="#shards"/></svg>
+  <div class="scroll-cue"><i></i>Role</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Direito Civil</span><span>Direito Administrativo</span><span>Família &amp; Sucessões</span><span>Compliance</span><span>Direito Empresarial</span><span>Societário</span>
+  <span>Direito Civil</span><span>Direito Administrativo</span><span>Família &amp; Sucessões</span><span>Compliance</span><span>Direito Empresarial</span><span>Societário</span>
+</div></div>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto">
+  <div class="photo"><img src="img/olhar.jpg" alt="Detalhe do rosto de Lisbeth Bastos, em luz baixa, com o olhar em destaque" loading="lazy" data-par="-0.12"></div>
+  <div class="eye-glint" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="copy">
+      <p class="eyebrow rv">O olhar por trás de cada caso</p>
+      <blockquote class="split">Todo processo tem uma história. <em>Todo detalhe, uma consequência.</em></blockquote>
+      <p class="rv" style="--d:2">Advocacia, para nós, começa antes da petição: começa por entender o que está em jogo para você — patrimônio, família, empresa, carreira. É desse olhar atento que nascem soluções seguras, sejam elas um acordo bem construído ou uma defesa firme.</p>
+      <p class="sig rv" style="--d:3">Lisbeth Bastos</p>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section class="pad" id="atuacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">Áreas de atuação</p>
+        <h2 class="split" style="margin-top:22px">Cada questão pede <em>uma estratégia.</em></h2>
+      </div>
+      <p class="lead rv" style="--d:2">Atuação consultiva, para prevenir conflitos, e contenciosa, para defender seus direitos — na esfera judicial, administrativa e extrajudicial.</p>
+    </div>
+
+    <div class="areas">
+      <ul class="alist" id="alist"></ul>
+      <aside class="apanel" id="apanel" aria-live="polite">
+        <div class="swap">
+          <svg class="ico" id="pico" viewBox="0 0 48 48" aria-hidden="true"></svg>
+          <p class="eyebrow" id="pnum"></p>
+          <h3 id="ptitle" style="margin-top:12px"></h3>
+          <p id="pdesc"></p>
+          <ul id="pitems"></ul>
+          <p class="law" id="plaw"></p>
+          <a class="btn ghost panel-cta mag" id="pcta" target="_blank" rel="noopener" href="#">Conversar sobre este tema <svg><use href="#arrow"/></svg></a>
         </div>
-        <div class="hero-portrait reveal">
-          <div class="portrait-arch" aria-hidden="true"></div>
-          <span class="portrait-word" aria-hidden="true">CONFIANÇA</span>
-          <img src="assets/lisbeth-hero.webp" alt="Advogada Lisbeth Bastos, de terno azul" width="1096" height="1448" fetchpriority="high">
-          <div class="portrait-label"><span>Lisbeth Bastos</span><small>ADVOGADA · OAB/DF 13.810</small></div>
-          <div class="experience-stamp"><strong>30<span>+</span></strong><span>ANOS DE<br>EXPERIÊNCIA</span></div>
-        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="insights pad" style="padding-block:110px">
+  <div class="wrap rail-hint">
+    <div>
+      <p class="eyebrow rv">O Direito mudou</p>
+      <h2 class="split" style="margin-top:20px">O que você <em>precisa saber</em> hoje.</h2>
+    </div>
+    <div class="rail-btns rv" style="--d:2">
+      <button aria-label="Anterior" data-dir="-1"><svg style="transform:scaleX(-1)"><use href="#arrow"/></svg></button>
+      <button aria-label="Próximo" data-dir="1"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" id="rail">
+    <article class="ins rv" style="--d:0"><div class="y">2024</div><h4>Divórcio e inventário em cartório, em mais situações</h4><p>Com a Resolução CNJ nº 571/2024, divórcios e inventários consensuais passaram a ser possíveis em cartório também em casos com filhos menores ou testamento, observadas as condições da norma. Guarda, convivência e alimentos seguem para o Judiciário. A presença de advogado continua obrigatória.</p><small>Família &amp; Sucessões</small></article>
+    <article class="ins rv" style="--d:1"><div class="y">2021</div><h4>Improbidade agora exige dolo</h4><p>A Lei nº 14.230/2021 reformou a Lei de Improbidade Administrativa: não há mais improbidade culposa. Para gestores e servidores, isso muda profundamente a estratégia de defesa.</p><small>Direito Administrativo</small></article>
+    <article class="ins rv" style="--d:2"><div class="y">2022</div><h4>Integridade virou critério de negócio</h4><p>O Decreto nº 11.129/2022 regulamenta a Lei Anticorrupção e define os parâmetros de avaliação de programas de integridade — um programa efetivo pode reduzir sanções aplicadas à empresa.</p><small>Compliance</small></article>
+    <article class="ins rv" style="--d:3"><div class="y">14.133</div><h4>Contratar com o poder público pede compliance</h4><p>A Nova Lei de Licitações exige programa de integridade do vencedor em contratações de grande vulto e o considera em critérios de desempate e na reabilitação de licitantes.</p><small>Licitações &amp; Contratos</small></article>
+    <article class="ins rv" style="--d:4"><div class="y">Sócios</div><h4>Acordo de sócios evita disputas longas</h4><p>Sem regras claras de saída, morte ou divergência entre sócios, a apuração de haveres tende a virar litígio. Um acordo bem desenhado define critérios, prazos e governança antes do conflito.</p><small>Societário</small></article>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="pad method" id="metodo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">Como trabalhamos</p>
+        <h2 class="split" style="margin-top:22px">Do primeiro contato <em>à solução.</em></h2>
       </div>
-      <div class="hero-bottom container"><span>PESSOAS. FAMÍLIAS. NEGÓCIOS.</span><a href="#essencia">Uma atuação próxima de você <span class="scroll-mark" aria-hidden="true"></span></a></div>
-    </section>
-    <section class="essence section" id="essencia">
-      <div class="container essence-grid">
-        <div class="reveal"><p class="eyebrow">BASTOS&BARROS ADVOCACIA</p><h2>Antes de cada questão,<br>existe <em>uma pessoa.</em></h2></div>
-        <div class="essence-copy reveal"><p>Uma mudança na família. Um contrato importante. Uma decisão que define os próximos passos de uma empresa.</p><p>Cada situação tem seu contexto. Nosso ponto de partida é compreendê-lo para apresentar caminhos jurídicos com clareza, discrição e responsabilidade.</p></div>
+      <p class="lead rv" style="--d:2">Um caminho claro, para que você saiba sempre em que ponto está — e quais são os próximos passos.</p>
+    </div>
+    <div class="steps" id="steps">
+      <div class="track"><i></i></div>
+      <div class="step rv" style="--d:0"><div class="dot">01</div><h4>Escuta</h4><p>Uma conversa reservada para entender os fatos, os documentos e, sobretudo, o que é importante para você.</p></div>
+      <div class="step rv" style="--d:1"><div class="dot">02</div><h4>Diagnóstico</h4><p>Análise técnica dos riscos, prazos e caminhos possíveis — judiciais, administrativos ou consensuais.</p></div>
+      <div class="step rv" style="--d:2"><div class="dot">03</div><h4>Estratégia</h4><p>Um plano de ação explicado em linguagem clara, com as decisões tomadas em conjunto.</p></div>
+      <div class="step rv" style="--d:3"><div class="dot">04</div><h4>Acompanhamento</h4><p>Atuação próxima e retorno constante sobre cada movimentação, até a conclusão do caso.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="pad about" id="sobre">
+  <div class="wrap">
+    <div class="frame rv rv-l">
+      <div class="box"></div><div class="fill"></div>
+      <img src="img/lisbeth-retrato.webp" alt="Retrato de Lisbeth Bastos, de braços cruzados, vestindo preto" width="900" height="1129" loading="lazy" data-par="-0.06">
+      <span class="tag">Lisbeth Bastos · OAB/DF 13.810</span>
+    </div>
+    <div class="bio">
+      <p class="eyebrow rv">Quem conduz o seu caso</p>
+      <h2 class="split" style="margin-top:22px">Lisbeth Bastos <span class="it">três décadas de Direito.</span></h2>
+      <p class="rv" style="--d:2">Advogada com mais de 30 anos de experiência, Lisbeth Bastos construiu uma atuação ampla e sólida em Direito Civil, Administrativo, Família, Compliance, Empresarial e Societário — o que permite enxergar cada caso por inteiro, inclusive onde as áreas se cruzam.</p>
+      <p class="rv" style="--d:3">Presente nos debates da advocacia do Distrito Federal, alia experiência técnica a um atendimento próximo e humano: cada cliente é recebido pessoalmente, ouvido com atenção e acompanhado de perto.</p>
+      <div class="stats rv" style="--d:4">
+        <div><b><span class="count" data-to="30">0</span>+</b><span>anos de experiência</span></div>
+        <div><b><span class="count" data-to="6">0</span></b><span>áreas integradas</span></div>
+        <div><b>1:1</b><span>atendimento pessoal</span></div>
       </div>
-      <div class="container principles"><div class="reveal"><span class="principle-icon" aria-hidden="true">◇</span><h3>Escuta atenta</h3><p>O contexto de quem procura orientação está no centro da análise.</p></div><div class="reveal"><span class="principle-icon" aria-hidden="true">◈</span><h3>Clareza nas decisões</h3><p>Possibilidades, riscos e próximos passos em uma linguagem acessível.</p></div><div class="reveal"><span class="principle-icon" aria-hidden="true">⌑</span><h3>Responsabilidade jurídica</h3><p>Atuação pautada na ética, no sigilo e na particularidade de cada caso.</p></div></div>
-    </section>
-    <section class="practice section" id="atuacao" aria-labelledby="practice-title">
-      <div class="container">
-        <div class="section-heading reveal"><div><p class="eyebrow">ÁREAS DE ATUAÇÃO</p><h2 id="practice-title">Perspectivas diferentes.<br><em>O mesmo cuidado.</em></h2></div><p>Da vida pessoal à rotina dos negócios, uma atuação jurídica conectada às suas necessidades.</p></div>
-        <div class="practice-grid">
-          <article class="practice-card reveal"><div class="area-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 8h22v27H9zM15 5h10v6H15zM14 18h12M14 24h12M14 30h8"/></svg></div><h3>Direito Civil</h3><p>Segurança jurídica nas relações, nos contratos e nas questões do patrimônio.</p><ul><li>Elaboração e análise de contratos</li><li>Obrigações e responsabilidade civil</li><li>Questões patrimoniais e indenizatórias</li></ul><a class="area-contact" data-area="Direito Civil" href="https://wa.me/5561984011331" target="_blank" rel="noopener noreferrer">Consultar sobre esta área</a></article>
-          <article class="practice-card reveal"><div class="area-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="m5 14 15-8 15 8ZM8 33h24M6 36h28M11 17v13M20 17v13M29 17v13"/></svg></div><h3>Direito Administrativo</h3><p>Orientação nas relações entre pessoas, empresas e a Administração Pública.</p><ul><li>Processos e recursos administrativos</li><li>Licitações e contratos públicos</li><li>Direitos perante o poder público</li></ul><a class="area-contact" data-area="Direito Administrativo" href="https://wa.me/5561984011331" target="_blank" rel="noopener noreferrer">Consultar sobre esta área</a></article>
-          <article class="practice-card reveal"><div class="area-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 33S5 24 5 14a8 8 0 0 1 15-3 8 8 0 0 1 15 3c0 10-15 19-15 19Z"/></svg></div><h3>Direito de Família</h3><p>Um olhar atento às relações familiares e às decisões que transformam vidas.</p><ul><li>Divórcio e dissolução de união estável</li><li>Guarda, convivência e alimentos</li><li>Partilha e construção de acordos</li></ul><a class="area-contact" data-area="Direito de Família" href="https://wa.me/5561984011331" target="_blank" rel="noopener noreferrer">Consultar sobre esta área</a></article>
-          <article class="practice-card reveal"><div class="area-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 5 7 10v10c0 8 13 15 13 15s13-7 13-15V10Z"/><path d="m13 20 5 5 10-11"/></svg></div><h3>Compliance</h3><p>Prevenção de riscos e fortalecimento de uma cultura de integridade nos negócios.</p><ul><li>Mapeamento de riscos jurídicos</li><li>Políticas e códigos de conduta</li><li>Orientação em integridade empresarial</li></ul><a class="area-contact" data-area="Compliance" href="https://wa.me/5561984011331" target="_blank" rel="noopener noreferrer">Consultar sobre esta área</a></article>
-          <article class="practice-card reveal"><div class="area-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M5 14h30v20H5zM14 14V7h12v7M5 22h30M17 20h6v5h-6z"/></svg></div><h3>Empresarial e Societário</h3><p>Apoio jurídico para estruturar relações empresariais e orientar decisões entre sócios.</p><ul><li>Contratos e organização societária</li><li>Acordos de sócios e governança</li><li>Prevenção e tratamento de conflitos</li></ul><a class="area-contact" data-area="Direito Empresarial e Societário" href="https://wa.me/5561984011331" target="_blank" rel="noopener noreferrer">Consultar sobre esta área</a></article>
-          <aside class="practice-invitation reveal"><span class="large-amp" aria-hidden="true">&</span><div><p class="eyebrow">O PRIMEIRO PASSO É O DIÁLOGO</p><h3>Qual é o seu<br><em>momento?</em></h3><p>Entre em contato para informar sua necessidade e saber como funciona o atendimento.</p><a class="button button-outline" data-whatsapp href="https://wa.me/5561984011331" target="_blank" rel="noopener noreferrer">Falar com o escritório</a></div></aside>
-        </div>
-      </div>
-    </section>
-    <section class="portrait-story" aria-labelledby="story-title">
-      <img class="story-photo" src="assets/lisbeth-moody.webp" width="1672" height="941" alt="Close do olhar de Lisbeth Bastos, com iluminação suave e sombras em tom grafite" loading="lazy">
-      <div class="story-shade" aria-hidden="true"></div>
-      <div class="container story-inner"><div class="story-copy reveal"><p class="eyebrow">ATENÇÃO AO QUE É SINGULAR</p><h2 id="story-title">Um olhar atento.<br><em>Uma história<br>de cada vez.</em></h2><span class="story-line" aria-hidden="true"></span><p>Por trás de cada questão jurídica, há escolhas, relações e uma vida em movimento. Compreender essa história é o primeiro passo.</p></div></div>
-    </section>
-    <section class="about section" id="lisbeth" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="about-image reveal"><div class="about-frame" aria-hidden="true"></div><span class="about-monogram" aria-hidden="true">LB</span><img src="assets/lisbeth-sobre.webp" alt="Lisbeth Bastos, advogada, com os braços cruzados" width="1296" height="1224" loading="lazy"><div class="about-caption">Experiência que acolhe.<br><em>Presença que orienta.</em></div></div>
-        <div class="about-copy reveal"><p class="eyebrow">CONHEÇA LISBETH BASTOS</p><h2 id="about-title">Uma trajetória no Direito.<br><em>Um olhar para você.</em></h2><p class="intro">Mais de 30 anos de experiência para compreender o que está em jogo em cada decisão.</p><p>Lisbeth Bastos é advogada, inscrita na OAB/DF sob o nº 13.810, e integra a Bastos&Barros Advocacia, em Águas Claras, Distrito Federal.</p><p>Sua atuação abrange Direito Civil, Administrativo, Família, Compliance, Direito Empresarial e Societário. Uma trajetória que reúne diferentes perspectivas para a análise de questões pessoais e empresariais.</p><div class="signature">Lisbeth Bastos<span>ADVOGADA · OAB/DF 13.810</span></div><a class="text-link instagram-link" href="https://www.instagram.com/lisbethbastos/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg>Acompanhe @lisbethbastos</a></div>
-      </div>
-    </section>
-    <section class="process section" id="atendimento">
-      <div class="container"><div class="process-heading reveal"><p class="eyebrow">COMO COMEÇAMOS</p><h2>Um caminho mais claro<br><em>começa com uma conversa.</em></h2></div><div class="process-grid"><article class="reveal"><span class="process-node" aria-hidden="true"></span><h3>Conte seu contexto</h3><p>Entre em contato pelo WhatsApp e apresente, de forma breve, o assunto sobre o qual precisa de orientação.</p></article><article class="reveal"><span class="process-node" aria-hidden="true"></span><h3>Organize as informações</h3><p>O escritório informa como funciona o atendimento e quais documentos podem ser necessários para a consulta.</p></article><article class="reveal"><span class="process-node" aria-hidden="true"></span><h3>Compreenda os caminhos</h3><p>Na consulta, a análise do contexto permite esclarecer possibilidades, riscos e próximos passos aplicáveis ao caso.</p></article></div></div>
-    </section>
-    <section class="faq section" id="duvidas" aria-labelledby="faq-title"><div class="container faq-grid"><div class="reveal"><p class="eyebrow">INFORMAÇÃO TRAZ CLAREZA</p><h2 id="faq-title">Antes do<br><em>primeiro contato.</em></h2><p>Algumas orientações para começar.</p></div><div class="faq-list reveal"><details><summary>Como posso solicitar um atendimento?<span aria-hidden="true">+</span></summary><div><p>Use um dos botões de WhatsApp da página para entrar em contato com o escritório pelo número (61) 98401-1331. Informe seu nome e o tema da sua necessidade. As condições e a disponibilidade de atendimento são informadas diretamente pelo escritório.</p></div></details><details><summary>Quais documentos devo separar?<span aria-hidden="true">+</span></summary><div><p>Os documentos dependem do assunto. Contratos, comunicações, decisões e outros registros relacionados à situação podem ajudar na análise. Antes de encaminhar documentos pessoais ou informações sensíveis, confirme com o escritório o canal e a forma de envio.</p></div></details><details><summary>Meu caso precisa se tornar um processo?<span aria-hidden="true">+</span></summary><div><p>Nem toda questão exige uma ação judicial. Conforme a situação, podem ser avaliados negociação, elaboração de instrumentos jurídicos e soluções consensuais. A viabilidade de cada caminho depende da análise individual do caso.</p></div></details><details><summary>O escritório atende pessoas e empresas?<span aria-hidden="true">+</span></summary><div><p>As áreas de atuação abrangem questões de pessoas físicas, famílias e empresas. Entre em contato para verificar se a sua demanda está dentro do escopo de atendimento da Bastos&Barros.</p></div></details><details><summary>Onde fica o escritório?<span aria-hidden="true">+</span></summary><div><p>A Bastos&Barros atua em Águas Claras, no Distrito Federal. Confirme o endereço de atendimento e o agendamento diretamente pelo WhatsApp antes de se deslocar.</p></div></details></div></div></section>
-    <section class="contact section" id="contato"><div class="contact-orbit" aria-hidden="true"></div><div class="container contact-inner reveal"><p class="eyebrow">BASTOS&BARROS · ÁGUAS CLARAS, DF</p><h2>Suas decisões merecem<br><em>uma orientação cuidadosa.</em></h2><p>Converse com o escritório e saiba como iniciar seu atendimento.</p><a class="button button-gold" data-whatsapp href="https://wa.me/5561984011331" target="_blank" rel="noopener noreferrer"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Entrar em contato pelo WhatsApp</a><a class="contact-phone" href="tel:+5561984011331">(61) 98401-1331</a><span class="contact-note">Atendimento mediante agendamento.</span></div></section>
-  </main>
-  <footer><div class="container footer-main"><a class="brand" href="#inicio" aria-label="Bastos&Barros, início"><span class="brand-symbol" aria-hidden="true">B<span>&</span>B</span><span class="brand-text">BASTOS<span>&</span>BARROS<small>ADVOCACIA</small></span></a><p>Direito Civil · Administrativo · Família<br>Compliance · Empresarial e Societário</p><div><a href="https://www.instagram.com/lisbethbastos/" target="_blank" rel="noopener noreferrer">Instagram @lisbethbastos</a><span>Águas Claras · Distrito Federal</span></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Bastos&Barros Advocacia.</span><span>Lisbeth Bastos · OAB/DF 13.810</span><button class="privacy-open">Privacidade</button></div><p class="container legal-note">Conteúdo informativo. A análise jurídica depende das circunstâncias e dos documentos de cada caso.</p></footer>
-  <a class="floating-contact" href="https://wa.me/5561984011331" data-whatsapp target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Bastos e Barros pelo WhatsApp"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Converse pelo WhatsApp</span></a>
-  <dialog id="privacy-dialog" aria-labelledby="privacy-title"><button class="privacy-close" aria-label="Fechar aviso de privacidade">×</button><p class="eyebrow">BASTOS&BARROS</p><h2 id="privacy-title">Privacidade</h2><p>Esta página não possui formulário de cadastro nem utiliza cookies de análise ou publicidade implementados pelo escritório.</p><p>Ao acessar os links de WhatsApp e Instagram, você será direcionado a serviços externos, que possuem suas próprias políticas de privacidade. As fontes desta página são carregadas pelo Google Fonts.</p><p>Envie apenas as informações necessárias ao primeiro contato. Confirme diretamente com o escritório como documentos e informações pessoais devem ser compartilhados.</p><p>Para dúvidas sobre dados enviados ao escritório, entre em contato pelo telefone (61) 98401-1331.</p></dialog>
+      <div class="values rv" style="--d:5"><span>Ética</span><span>Sigilo</span><span>Transparência</span><span>Escuta</span><span>Estratégia</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="pad" id="duvidas">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="eyebrow rv">Dúvidas frequentes</p>
+      <h2 class="split" style="margin-top:22px">Antes da <em>primeira conversa.</em></h2>
+      <p class="lead rv" style="--d:2;margin-top:24px">Não encontrou sua dúvida? Envie uma mensagem — respondemos pessoalmente.</p>
+    </div>
+    <div class="rv" style="--d:1">
+      <details><summary>Como faço para agendar um atendimento?<i></i></summary><div class="ans"><div><p>Pelo WhatsApp (61) 98401-1331. Você conta brevemente sua situação e agendamos uma conversa, presencial em Águas Claras ou por videochamada.</p></div></div></details>
+      <details><summary>O atendimento pode ser online?<i></i></summary><div class="ans"><div><p>Sim. Reuniões por videochamada, envio digital de documentos e acompanhamento remoto permitem atender clientes de todo o Distrito Federal e de outras localidades.</p></div></div></details>
+      <details><summary>É possível fazer divórcio ou inventário em cartório?<i></i></summary><div class="ans"><div><p>Em muitos casos, sim — quando há consenso entre as partes. Desde 2024, isso vale também, em hipóteses específicas, para famílias com filhos menores ou com testamento. A participação de advogado é obrigatória e avaliamos com você o caminho mais rápido e seguro.</p></div></div></details>
+      <details><summary>Minha empresa precisa de um programa de compliance?<i></i></summary><div class="ans"><div><p>Para empresas que contratam com o poder público, ele pode ser exigido ou pesar a favor; para todas, reduz riscos legais e reputacionais. Fazemos um diagnóstico proporcional ao porte e à realidade do seu negócio.</p></div></div></details>
+      <details><summary>Sou servidor e respondo a um processo disciplinar. O que fazer?<i></i></summary><div class="ans"><div><p>Procure orientação o quanto antes: os prazos de defesa são curtos e as primeiras manifestações costumam definir o rumo do processo. Atuamos em PAD, sindicâncias e ações de improbidade.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <svg class="shards" aria-hidden="true"><use href="#shards"/></svg>
+  <svg class="shards r" aria-hidden="true"><use href="#shards"/></svg>
+  <div class="wrap" style="position:relative;z-index:2">
+    <svg class="mono rv" style="width:64px;height:64px;margin:0 auto"><use href="#mono"/></svg>
+    <h2 class="split">Vamos conversar sobre <em>o seu caso?</em></h2>
+    <p class="lead rv" style="--d:2">Uma conversa franca é o primeiro passo para entender seus direitos e decidir com segurança.</p>
+    <div class="ctas rv" style="--d:3">
+      <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20Dra.%20Lisbeth.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Chamar no WhatsApp</a>
+      <a class="btn ghost mag" href="https://www.instagram.com/lisbethbastos/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg> @lisbethbastos</a>
+    </div>
+    <div class="contact rv" style="--d:4">
+      <a href="https://wa.me/5561984011331" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span><small>WhatsApp</small><b>(61) 98401-1331</b></span></a>
+      <a href="https://www.instagram.com/lisbethbastos/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg><span><small>Instagram</small><b>@lisbethbastos</b></span></a>
+      <div><svg><use href="#pin"/></svg><span><small>Escritório</small><b>Águas Claras · Brasília, DF</b></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="brand"><svg class="mono"><use href="#mono"/></svg><span><b>Bastos &amp; Barros</b><small>Advocacia</small></span></a>
+    <p>Lisbeth Bastos · Advogada · OAB/DF 13.810 · Águas Claras, Distrito Federal</p>
+    <p>Conteúdo de caráter exclusivamente informativo, em conformidade com o Código de Ética e Disciplina da OAB. Não constitui consulta jurídica nem promessa de resultado.</p>
+    <p>© <span id="yr"></span> Bastos &amp; Barros Advocacia</p>
+  </div>
+</footer>
+
+<a class="wa" id="wa" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20Dra.%20Lisbeth.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg><use href="#wa"/></svg><span>Fale com a Dra. Lisbeth</span></a>
+
+<script>
+(() => {
+const WA = t => "https://wa.me/5561984011331?text=" + encodeURIComponent(t);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- areas data (researched) ---------- */
+const ICONS = {
+  civil:'<g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M14 6h16l8 8v28H14z"/><path d="M30 6v8h8M19 22h14M19 28h14M19 34h9"/></g>',
+  adm:'<g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 18 24 7l18 11H6Z"/><path d="M10 18v18M18 18v18M30 18v18M38 18v18M6 40h36M4 44h40"/></g>',
+  fam:'<g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="17" cy="14" r="5"/><circle cx="31" cy="14" r="5"/><circle cx="24" cy="27" r="4"/><path d="M8 40c0-7 4-12 9-12M40 40c0-7-4-12-9-12M17 42c0-5 3-8 7-8s7 3 7 8"/></g>',
+  comp:'<g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M24 5 8 11v11c0 10 7 18 16 21 9-3 16-11 16-21V11L24 5Z"/><path d="m17 24 5 5 9-10"/></g>',
+  emp:'<g fill="none" stroke="currentColor" stroke-width="1.3"><rect x="6" y="14" width="36" height="26"/><path d="M18 14V9h12v5M6 24h36M22 24v4h4v-4"/></g>',
+  soc:'<g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="10" r="4"/><circle cx="10" cy="36" r="4"/><circle cx="38" cy="36" r="4"/><path d="M24 14v8M24 22 12 33M24 22l12 11M14 36h20"/></g>'
+};
+const AREAS = [
+ {k:"civil",t:"Direito Civil",d:"Proteção do patrimônio e das relações do dia a dia — dos contratos às indenizações. Atuação preventiva, para que os acordos já nasçam seguros, e contenciosa, quando é preciso exigir o que é devido.",
+  i:["Elaboração, revisão e rescisão de contratos","Responsabilidade civil e ações indenizatórias","Cobranças, execuções e negociação de dívidas","Questões imobiliárias, posse e propriedade","Relações de consumo"],law:"Código Civil · Código de Processo Civil · Código de Defesa do Consumidor"},
+ {k:"adm",t:"Direito Administrativo",d:"Para servidores, gestores e empresas que se relacionam com o poder público. Em Brasília, onde a Administração está em toda parte, conhecer suas regras é essencial para se defender e para contratar com segurança.",
+  i:["Processo administrativo disciplinar (PAD) e sindicâncias","Defesa em ações de improbidade administrativa","Licitações e contratos administrativos","Direitos de servidores públicos","Atuação perante tribunais de contas e órgãos de controle"],law:"Lei 8.112/1990 · Lei 9.784/1999 · Lei 14.133/2021 · Lei 14.230/2021"},
+ {k:"fam",t:"Família & Sucessões",d:"Momentos delicados pedem técnica e sensibilidade. Buscamos soluções consensuais sempre que possível — inclusive em cartório — e firmeza quando o litígio é inevitável, sempre protegendo filhos e patrimônio.",
+  i:["Divórcio e dissolução de união estável, judicial ou extrajudicial","Guarda, convivência e pensão alimentícia","Inventário, partilha e testamentos","Planejamento patrimonial e sucessório","Pactos antenupciais e contratos de convivência"],law:"Código Civil · Resolução CNJ 35/2007, alterada pela Resolução CNJ 571/2024"},
+ {k:"comp",t:"Compliance",d:"Integridade como estratégia: programas que reduzem riscos legais e reputacionais, protegem gestores e abrem portas — especialmente para empresas que contratam com o poder público.",
+  i:["Estruturação de programas de integridade","Mapeamento e gestão de riscos","Códigos de conduta, políticas e treinamentos","Canais de denúncia e investigações internas","Due diligence de terceiros e parceiros"],law:"Lei Anticorrupção 12.846/2013 · Decreto 11.129/2022 · Lei 14.133/2021"},
+ {k:"emp",t:"Direito Empresarial",d:"Assessoria jurídica para que o negócio cresça com segurança: contratos bem redigidos, riscos antecipados e conflitos resolvidos com visão de negócio.",
+  i:["Contratos empresariais e de parceria","Assessoria jurídica preventiva e contínua","Negociação e resolução de conflitos comerciais","Proteção de marca e de ativos do negócio"],law:"Código Civil (Livro II — Direito de Empresa)"},
+ {k:"soc",t:"Direito Societário",d:"As regras entre sócios definem o futuro da empresa. Estruturamos sociedades e acordos que previnem impasses — e conduzimos com equilíbrio as situações de saída, divergência ou sucessão.",
+  i:["Constituição e alterações de sociedades","Acordos de sócios e de quotistas","Entrada e saída de sócios","Dissolução parcial e apuração de haveres","Holdings e organização patrimonial familiar"],law:"Código Civil · Lei 6.404/1976 (S.A.)"}
+];
+
+const list = document.getElementById("alist"), panel = document.getElementById("apanel");
+AREAS.forEach((a,idx) => {
+  const li = document.createElement("li");
+  li.innerHTML = `<button aria-expanded="false"><span class="n">0${idx+1}</span><span class="t">${a.t}</span><span class="plus"></span></button>
+  <div class="mobile-body"><div class="inner"><p>${a.d}</p><ul>${a.i.map(x=>`<li>${x}</li>`).join("")}</ul>
+  <a class="btn ghost" style="margin-top:22px" target="_blank" rel="noopener" href="${WA("Olá, Dra. Lisbeth. Gostaria de conversar sobre "+a.t+".")}">Conversar sobre ${a.t}</a></div></div>`;
+  li.querySelector("button").addEventListener("click", () => select(idx, true));
+  li.querySelector("button").addEventListener("mouseenter", () => { if (innerWidth > 1024) select(idx); });
+  list.appendChild(li);
+});
+let cur = -1;
+function select(idx, toggle){
+  const items = [...list.children];
+  if (innerWidth <= 1024 && toggle && cur === idx){ items[idx].classList.remove("on"); items[idx].querySelector("button").setAttribute("aria-expanded","false"); cur=-1; return; }
+  if (idx === cur) return;
+  items.forEach((li,i)=>{li.classList.toggle("on",i===idx);li.querySelector("button").setAttribute("aria-expanded",i===idx)});
+  const a = AREAS[idx]; cur = idx;
+  panel.classList.add("out");
+  setTimeout(() => {
+    document.getElementById("pico").innerHTML = ICONS[a.k];
+    document.getElementById("pnum").textContent = "Área 0"+(idx+1);
+    document.getElementById("ptitle").textContent = a.t;
+    document.getElementById("pdesc").textContent = a.d;
+    document.getElementById("pitems").innerHTML = a.i.map(x=>`<li>${x}</li>`).join("");
+    document.getElementById("plaw").textContent = a.law;
+    document.getElementById("pcta").href = WA("Olá, Dra. Lisbeth. Gostaria de conversar sobre "+a.t+".");
+    panel.classList.remove("out");
+  }, cur === -1 ? 0 : 260);
+}
+select(0);
+panel.addEventListener("pointermove", e => { const r = panel.getBoundingClientRect(); panel.style.setProperty("--mx",(e.clientX-r.left)+"px"); panel.style.setProperty("--my",(e.clientY-r.top)+"px"); });
+
+/* ---------- split text ---------- */
+document.querySelectorAll(".split").forEach(el => {
+  let i = 0;
+  const walk = node => [...node.childNodes].forEach(n => {
+    if (n.nodeType === 3) {
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(part => {
+        if (!part) return;
+        if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(" ")); return; }
+        const w = document.createElement("span"); w.className = "w";
+        const s = document.createElement("span"); s.textContent = part; s.style.setProperty("--i", i++);
+        w.appendChild(s); frag.appendChild(w);
+      });
+      n.replaceWith(frag);
+    } else if (n.nodeType === 1) walk(n);
+  });
+  walk(el);
+});
+
+/* ---------- reveal on scroll ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); if (e.target.querySelectorAll) e.target.querySelectorAll(".count").forEach(count); } }), {threshold:.18, rootMargin:"0px 0px -6% 0px"});
+document.querySelectorAll(".rv,.split,.manifesto").forEach(el => io.observe(el));
+
+/* ---------- counters ---------- */
+function count(el){
+  if (el.dataset.done) return; el.dataset.done = 1;
+  const to = +el.dataset.to, t0 = performance.now(), dur = reduce ? 0 : 1800;
+  const tick = now => { const p = dur ? Math.min((now-t0)/dur,1) : 1; el.textContent = Math.round(to*(1-Math.pow(1-p,4))); if (p<1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+
+/* ---------- scroll-driven: progress, nav, parallax, method line ---------- */
+const prog = document.getElementById("progress"), nav = document.getElementById("nav"), wa = document.getElementById("wa");
+const pars = [...document.querySelectorAll("[data-par]")];
+const steps = document.getElementById("steps"), stepEls = [...steps.querySelectorAll(".step")];
+let ticking = false;
+function onScroll(){
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  prog.style.transform = `scaleX(${y/h})`;
+  nav.classList.toggle("solid", y > 40);
+  wa.classList.toggle("show", y > innerHeight*.7);
+  if (!reduce){
+    pars.forEach(el => { const r = el.parentElement.getBoundingClientRect(); const c = r.top + r.height/2 - innerHeight/2; el.style.transform = `translate3d(0,${c*+el.dataset.par}px,0)`; });
+  }
+  const r = steps.getBoundingClientRect();
+  const p = Math.min(Math.max((innerHeight*.75 - r.top)/(r.height*.9),0),1);
+  steps.style.setProperty("--p", p);
+  stepEls.forEach((s,i) => s.classList.toggle("lit", p >= i/(stepEls.length-1) - .02));
+  ticking = false;
+}
+addEventListener("scroll", () => { if (!ticking){ requestAnimationFrame(onScroll); ticking = true; } }, {passive:true});
+addEventListener("resize", onScroll); onScroll();
+
+/* ---------- hero: portrait reacts to cursor ---------- */
+const portrait = document.getElementById("portrait"), pimg = portrait.querySelector("img");
+if (!reduce && matchMedia("(pointer:fine)").matches){
+  document.querySelector(".hero").addEventListener("pointermove", e => {
+    const x = e.clientX/innerWidth - .5, y = e.clientY/innerHeight - .5;
+    pimg.style.transform = `translate3d(${x*-14}px,${y*-8}px,0)`;
+    portrait.querySelector(".arc").style.transform = `translate(calc(-50% + ${x*22}px),calc(-50% + ${y*16}px))`;
+    portrait.querySelector(".halo").style.transform = `translate(calc(-50% + ${x*30}px),calc(-50% + ${y*20}px))`;
+  });
+  pimg.addEventListener("animationend", () => { pimg.style.animation = "none"; pimg.style.opacity = 1; pimg.style.transition = "transform .9s cubic-bezier(.22,1,.36,1)"; });
+
+  /* magnetic buttons */
+  document.querySelectorAll(".mag").forEach(b => {
+    b.addEventListener("pointermove", e => { const r = b.getBoundingClientRect(); b.style.setProperty("--x", (e.clientX-r.left-r.width/2)*.22+"px"); b.style.setProperty("--y", (e.clientY-r.top-r.height/2)*.3+"px"); });
+    b.addEventListener("pointerleave", () => { b.style.setProperty("--x","0px"); b.style.setProperty("--y","0px"); });
+  });
+}
+
+/* ---------- insights rail: buttons + drag ---------- */
+const rail = document.getElementById("rail");
+document.querySelectorAll(".rail-btns button").forEach(b => b.addEventListener("click", () => rail.scrollBy({left: +b.dataset.dir * (rail.firstElementChild.offsetWidth + 24), behavior:"smooth"})));
+let down = false, sx = 0, sl = 0;
+rail.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse") return; down = true; sx = e.clientX; sl = rail.scrollLeft; rail.classList.add("drag"); });
+addEventListener("pointerup", () => { down = false; rail.classList.remove("drag"); });
+rail.addEventListener("pointermove", e => { if (down) rail.scrollLeft = sl - (e.clientX - sx); });
+
+/* only one FAQ open */
+document.querySelectorAll("details").forEach(d => d.addEventListener("toggle", () => { if (d.open) document.querySelectorAll("details").forEach(o => o !== d && (o.open = false)); }));
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+})();
+</script>
 </body>
 </html>

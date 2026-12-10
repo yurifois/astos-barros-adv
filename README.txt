@@ -47,3 +47,10 @@ Botão flutuante circular em verde escuro, com ícone WhatsApp do Simple Icons.
 Todos os ícones de WhatsApp dos botões foram substituídos pelo mesmo vetor.
 Fonte do ícone: https://github.com/simple-icons/simple-icons (licença CC0).
 Publicação Vercel: configuração estática em vercel.json, pasta de saída dist/.
+
+NOVA VERSÃO (10/12/2026)
+Página substituída por nova versão: preto e dourado, monograma B&B, tipografia
+Playfair Display + Manrope, retratos recortados (fundo removido com rembg),
+retrato do olhar em tratamento moody com rim light dourado, seis frentes de
+atuação em painel interativo, cards "O Direito mudou", método em linha do tempo,
+FAQ e CTAs para WhatsApp. Arquivos: dist/index.html, dist/img/, dist/favicon.svg.
