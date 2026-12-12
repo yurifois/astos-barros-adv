@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/francisco-hero.webp">
+<link rel="preload" as="image" href="img/lisbeth-hero.webp">
 <style>
 :root{
   --ink:#4e0a23; --ink-2:#430820; --ink-3:#5e1431; --deep:#38061a; --wine:#4e0a23; --champ:#d9c9af; --line:rgba(201,160,82,.3); --paper:#f4efe4; --navy-t:#4e0a23;
@@ -463,15 +464,16 @@ main>section::before,footer::before,.marquee::before{content:"";position:absolut
 main>section.light::before{background-image:url(img/veludo-creme.webp)}
 
 
-.hero.duo{min-height:100svh}
-.hero.duo h2.h1{font-size:clamp(36px,min(4.3vw,7.6vh),68px)}
-.hero.duo h2.h1 .l2{display:block;padding-left:.9em}
-@media (max-width:1024px){.hero.duo h2.h1 .l2{padding-left:0}}
 /* ===== Francisco Barros: centro do hero + seção própria ===== */
-.hero:not(.duo) .portrait{justify-content:center}
-.portrait img.fra{height:min(94cqh,124cqw);width:auto;
-  -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 99%);mask-image:linear-gradient(180deg,#000 78%,transparent 99%)}
-.plaque.p-fra{right:-6px;bottom:14%;max-width:250px}
+.portrait .fra-wrap{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-end;z-index:3;pointer-events:none}
+.portrait img.fra{height:min(67cqh,100cqw);width:auto;animation-delay:.35s;
+  -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%);
+  filter:drop-shadow(0 -10px 50px rgba(0,0,0,.55)) drop-shadow(0 0 30px rgba(201,163,92,.10))}
+.portrait img.lis,.portrait img.isa{filter:drop-shadow(0 30px 60px rgba(0,0,0,.55)) brightness(.9)}
+.portrait .plaque{z-index:4}
+.portrait .plaque.p-isa{bottom:60%}
+.portrait .plaque.p-lis{bottom:24%}
+.portrait .plaque.p-fra{right:auto;left:-6px;bottom:9%;max-width:230px}
 .juiz .photo{width:58%}
 .juiz .photo img{object-position:0% 30%}
 .juiz .eye-glint{left:12%;top:30%}
@@ -481,7 +483,8 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
 .juiz .stats div>span{letter-spacing:.08em}
 .juiz .sig small{display:block;margin-top:10px;font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 @media (min-width:1025px){.juiz{min-height:100svh}.juiz .stats{margin-top:3.5vh}.juiz .values{margin-top:3vh}.juiz .sig{margin-top:3vh}}
-@media (max-width:1024px){.plaque.p-fra{right:4%;bottom:8%}.plaque.p-fra span{letter-spacing:.12em}.portrait img.fra{height:min(96cqh,110cqw)}}
+@media (max-width:600px){.portrait .plaque{padding:8px 12px}.portrait .plaque b{font-size:16px}.portrait .plaque span{font-size:9px;margin-top:5px}.portrait .plaque.p-fra{max-width:170px}}
+@media (max-width:1024px){.portrait .plaque.p-fra{left:2%;bottom:2%}.plaque.p-fra span{letter-spacing:.12em}.portrait .plaque.p-isa{bottom:70%}.portrait .plaque.p-lis{right:2%;bottom:16%}.portrait img.fra{height:min(64cqh,92cqw)}}
 
 @media (min-width:1025px){.ig-link{margin-top:1.8vh}}
 @media (min-width:1025px) and (max-height:800px){#sobre .ig-link{display:none}}
@@ -607,25 +610,29 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow box rv" style="--d:0">Francisco Barros · Magistrado do trabalho aposentado</p>
-      <h1 class="split" style="margin-top:34px">Quem já julgou, <span class="l2"><em>sabe defender.</em></span></h1>
+      <p class="eyebrow box rv" style="--d:0">Advocacia consultiva e contenciosa · DF</p>
+      <h1 class="split" style="margin-top:34px">Segurança jurídica para você, <span class="l2"><em>para o seu negócio, para a sua família.</em></span></h1>
       <svg class="orn rv" style="--d:6" aria-hidden="true"><use href="#orn"/></svg>
-      <p class="lead rv" style="--d:7">Ex-servidor e magistrado aposentado da Justiça do Trabalho, especialista em Direito do Trabalho e em Administração Judiciária, Francisco Barros advoga desde 2019 — e lidera, ao lado de Lisbeth Bastos e Isabela Bueno, uma advocacia que vai do Direito do Trabalho ao Civil, ao Agronegócio e ao Bancário.</p>
+      <p class="lead rv" style="--d:7">Francisco Barros, magistrado do trabalho aposentado, Lisbeth Bastos, com mais de 30 anos de advocacia, e Isabela Bueno orientam trabalhadores, pessoas, famílias, empresas e produtores rurais — do Direito do Trabalho ao Civil, ao Agronegócio e ao Bancário — com escuta atenta, estratégia e presença do início ao fim.</p>
       <div class="ctas rv" style="--d:8">
-        <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20conversa%20com%20o%20Dr.%20Francisco%20Barros." target="_blank" rel="noopener">Falar com o escritório <svg><use href="#arrow"/></svg></a>
-        <a class="btn ghost mag" href="#francisco">Conheça a trajetória</a>
+        <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20conversa%20com%20o%20escrit%C3%B3rio." target="_blank" rel="noopener">Falar com o escritório <svg><use href="#arrow"/></svg></a>
+        <a class="btn ghost mag" href="#atuacao">Áreas de atuação</a>
       </div>
       <div class="hero-meta rv" style="--d:9">
-        <div><b><span class="count" data-to="36">0</span></b><span>anos de formação</span></div>
-        <div><b>2019</b><span>na advocacia</span></div>
+        <div><b><span class="count" data-to="30">0</span>+</b><span>anos de prática</span></div>
         <div><b><span class="count" data-to="9">0</span></b><span>frentes do Direito</span></div>
+        <div><b>DF</b><span>presencial e online</span></div>
       </div>
     </div>
     <div class="portrait" id="portrait">
       <div class="halo"></div>
       <svg class="arc" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="262"/></svg>
-      <img class="fra" src="img/francisco-hero.webp" alt="Francisco Barros, magistrado do trabalho aposentado, de terno escuro e gravata bordô" width="1500" height="1907" data-depth="12">
-      <div class="plaque p-fra rv rv-r" style="--d:10"><b>Francisco Barros</b><span>Juiz do Trabalho aposentado · OAB/DF 65.935</span></div>
+      <img class="isa" src="img/isabela-hero.webp" alt="Isabela Bueno, advogada, de camisa branca e braços cruzados" width="1178" height="2001" data-depth="7">
+      <img class="lis" src="img/lisbeth-hero.webp" alt="Lisbeth Bastos, advogada, de terno escuro e colar de pérolas" width="1000" height="2001" data-depth="14">
+      <div class="fra-wrap"><img class="fra" src="img/francisco-hero.webp" alt="Francisco Barros, magistrado do trabalho aposentado, de terno escuro e gravata bordô" width="1500" height="1907" data-depth="22"></div>
+      <div class="plaque p-isa rv rv-l" style="--d:11"><b>Isabela Bueno</b><span>OAB 29.289</span></div>
+      <div class="plaque p-lis rv rv-r" style="--d:10"><b>Lisbeth Bastos</b><span>OAB/DF 13.810</span></div>
+      <div class="plaque p-fra rv rv-l" style="--d:12"><b>Francisco Barros</b><span>Juiz do Trabalho aposentado · OAB/DF 65.935</span></div>
     </div>
   </div>
   <svg class="engr col l" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
@@ -660,37 +667,6 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
       <p class="sig rv" style="--d:6">Francisco Barros <small>OAB/DF 65.935</small></p>
     </div>
   </div>
-</section>
-
-<!-- LISBETH & ISABELA -->
-<section class="hero duo" id="socias">
-  <div class="wrap">
-    <div>
-      <p class="eyebrow box rv" style="--d:0">Lisbeth Bastos &amp; Isabela Bueno</p>
-      <h2 class="split h1" style="margin-top:34px">Clareza jurídica para <span class="l2"><em>decisões que importam.</em></span></h2>
-      <svg class="orn rv" style="--d:6" aria-hidden="true"><use href="#orn"/></svg>
-      <p class="lead rv" style="--d:7">Lisbeth Bastos, com mais de 30 anos de advocacia, e Isabela Bueno orientam pessoas, famílias, empresas e produtores rurais — do Direito Civil ao Agronegócio e ao Bancário — com escuta atenta, estratégia e presença do início ao fim.</p>
-      <div class="ctas rv" style="--d:8">
-        <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20Dra.%20Lisbeth.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Falar com o escritório <svg><use href="#arrow"/></svg></a>
-        <a class="btn ghost mag" href="#atuacao">Áreas de atuação</a>
-      </div>
-      <div class="hero-meta rv" style="--d:9">
-        <div><b><span class="count" data-to="30">0</span>+</b><span>anos de prática</span></div>
-        <div><b><span class="count" data-to="9">0</span></b><span>frentes do Direito</span></div>
-        <div><b>DF</b><span>presencial e online</span></div>
-      </div>
-    </div>
-    <div class="portrait">
-      <div class="halo"></div>
-      <svg class="arc" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="262"/></svg>
-      <img class="isa" src="img/isabela-hero.webp" alt="Isabela Bueno, advogada, de camisa branca e braços cruzados" width="1178" height="2001" loading="lazy" data-depth="7">
-      <img class="lis" src="img/lisbeth-hero.webp" alt="Lisbeth Bastos, advogada, de terno escuro e colar de pérolas" width="1000" height="2001" loading="lazy" data-depth="14">
-      <div class="plaque p-isa rv rv-l" style="--d:11"><b>Isabela Bueno</b><span>OAB 29.289</span></div>
-      <div class="plaque rv rv-r" style="--d:10"><b>Lisbeth Bastos</b><span>OAB/DF 13.810</span></div>
-    </div>
-  </div>
-  <svg class="engr col l" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
-  <svg class="engr col r" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
 </section>
 
 <!-- AREAS -->
