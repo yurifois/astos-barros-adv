@@ -466,16 +466,19 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
 
 /* ===== Francisco Barros: centro do hero + seção própria ===== */
 .portrait .fra-wrap{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-end;z-index:3;pointer-events:none}
-.portrait img.fra{height:min(57cqh,86cqw);width:auto;animation-delay:.35s;
+.portrait img.fra{height:min(72cqh,92cqw);width:auto;animation-delay:.35s;
   -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%);
   filter:drop-shadow(0 -10px 50px rgba(0,0,0,.55)) drop-shadow(0 0 30px rgba(201,163,92,.10))}
 .portrait img.lis,.portrait img.isa{filter:drop-shadow(0 30px 60px rgba(0,0,0,.55)) brightness(.9)}
+/* trio: advogadas afastadas para os lados, juiz alto ao centro */
+.hero:not(.duo) .portrait img.isa{position:absolute;left:-14%;bottom:0;height:min(88cqh,96cqw)}
+.hero:not(.duo) .portrait img.lis{position:absolute;right:-14%;bottom:0;height:min(94cqh,104cqw)}
 .portrait .plaque{z-index:4;padding:11px 15px;max-width:none;white-space:nowrap}
 .portrait .plaque b{font-size:19px}
 .portrait .plaque span{font-size:10px;margin-top:6px;letter-spacing:.18em}
 .portrait .plaque span.sub{margin-top:4px;color:var(--muted);letter-spacing:.12em}
-.portrait .plaque.p-isa{left:-6px;right:auto;bottom:24%}
-.portrait .plaque.p-lis{right:-6px;left:auto;bottom:24%}
+.portrait .plaque.p-isa{left:-12%;right:auto;bottom:22%}
+.portrait .plaque.p-lis{right:-12%;left:auto;bottom:22%}
 .portrait .plaque.p-fra{left:50%;right:auto;bottom:3%;transform:translateX(-50%);text-align:center}
 .portrait .plaque.p-fra.rv{transform:translate(-50%,24px)}.portrait .plaque.p-fra.rv.in{transform:translateX(-50%)}
 .juiz .photo{width:58%}
@@ -488,7 +491,7 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
 .juiz .sig small{display:block;margin-top:10px;font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 @media (min-width:1025px){.juiz{min-height:100svh}.juiz .stats{margin-top:3.5vh}.juiz .values{margin-top:3vh}.juiz .sig{margin-top:3vh}}
 @media (max-width:1024px){.portrait img.fra{height:min(64cqh,92cqw)}.portrait .plaque.p-isa{left:1%;bottom:20%}.portrait .plaque.p-lis{right:1%;bottom:20%}}
-@media (max-width:600px){.portrait .plaque{padding:7px 10px}.portrait .plaque b{font-size:14px}.portrait .plaque span{font-size:8px;margin-top:4px;letter-spacing:.12em}.portrait .plaque.p-isa,.portrait .plaque.p-lis{bottom:24%}}
+@media (max-width:600px){.hero:not(.duo) .portrait img.isa{left:-7%}.hero:not(.duo) .portrait img.lis{right:-7%}.portrait .plaque.p-isa{left:1%}.portrait .plaque.p-lis{right:1%}.portrait .plaque{padding:7px 10px}.portrait .plaque b{font-size:14px}.portrait .plaque span{font-size:8px;margin-top:4px;letter-spacing:.12em}.portrait .plaque.p-isa,.portrait .plaque.p-lis{bottom:24%}}
 
 @media (min-width:1025px){.ig-link{margin-top:1.8vh}}
 @media (min-width:1025px) and (max-height:800px){#sobre .ig-link{display:none}}
