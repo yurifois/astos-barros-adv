@@ -466,14 +466,18 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
 
 /* ===== Francisco Barros: centro do hero + seção própria ===== */
 .portrait .fra-wrap{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-end;z-index:3;pointer-events:none}
-.portrait img.fra{height:min(67cqh,100cqw);width:auto;animation-delay:.35s;
+.portrait img.fra{height:min(57cqh,86cqw);width:auto;animation-delay:.35s;
   -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%);
   filter:drop-shadow(0 -10px 50px rgba(0,0,0,.55)) drop-shadow(0 0 30px rgba(201,163,92,.10))}
 .portrait img.lis,.portrait img.isa{filter:drop-shadow(0 30px 60px rgba(0,0,0,.55)) brightness(.9)}
-.portrait .plaque{z-index:4}
-.portrait .plaque.p-isa{bottom:60%}
-.portrait .plaque.p-lis{bottom:24%}
-.portrait .plaque.p-fra{right:auto;left:-6px;bottom:9%;max-width:230px}
+.portrait .plaque{z-index:4;padding:11px 15px;max-width:none;white-space:nowrap}
+.portrait .plaque b{font-size:19px}
+.portrait .plaque span{font-size:10px;margin-top:6px;letter-spacing:.18em}
+.portrait .plaque span.sub{margin-top:4px;color:var(--muted);letter-spacing:.12em}
+.portrait .plaque.p-isa{left:-6px;right:auto;bottom:24%}
+.portrait .plaque.p-lis{right:-6px;left:auto;bottom:24%}
+.portrait .plaque.p-fra{left:50%;right:auto;bottom:3%;transform:translateX(-50%);text-align:center}
+.portrait .plaque.p-fra.rv{transform:translate(-50%,24px)}.portrait .plaque.p-fra.rv.in{transform:translateX(-50%)}
 .juiz .photo{width:58%}
 .juiz .photo img{object-position:0% 30%}
 .juiz .eye-glint{left:12%;top:30%}
@@ -483,8 +487,8 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
 .juiz .stats div>span{letter-spacing:.08em}
 .juiz .sig small{display:block;margin-top:10px;font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 @media (min-width:1025px){.juiz{min-height:100svh}.juiz .stats{margin-top:3.5vh}.juiz .values{margin-top:3vh}.juiz .sig{margin-top:3vh}}
-@media (max-width:600px){.portrait .plaque{padding:8px 12px}.portrait .plaque b{font-size:16px}.portrait .plaque span{font-size:9px;margin-top:5px}.portrait .plaque.p-fra{max-width:170px}}
-@media (max-width:1024px){.portrait .plaque.p-fra{left:2%;bottom:2%}.plaque.p-fra span{letter-spacing:.12em}.portrait .plaque.p-isa{bottom:70%}.portrait .plaque.p-lis{right:2%;bottom:16%}.portrait img.fra{height:min(64cqh,92cqw)}}
+@media (max-width:1024px){.portrait img.fra{height:min(64cqh,92cqw)}.portrait .plaque.p-isa{left:1%;bottom:20%}.portrait .plaque.p-lis{right:1%;bottom:20%}}
+@media (max-width:600px){.portrait .plaque{padding:7px 10px}.portrait .plaque b{font-size:14px}.portrait .plaque span{font-size:8px;margin-top:4px;letter-spacing:.12em}.portrait .plaque.p-isa,.portrait .plaque.p-lis{bottom:24%}}
 
 @media (min-width:1025px){.ig-link{margin-top:1.8vh}}
 @media (min-width:1025px) and (max-height:800px){#sobre .ig-link{display:none}}
@@ -632,7 +636,7 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
       <div class="fra-wrap"><img class="fra" src="img/francisco-hero.webp" alt="Francisco Barros, magistrado do trabalho aposentado, de terno escuro e gravata bordô" width="1500" height="1907" data-depth="22"></div>
       <div class="plaque p-isa rv rv-l" style="--d:11"><b>Isabela Bueno</b><span>OAB 29.289</span></div>
       <div class="plaque p-lis rv rv-r" style="--d:10"><b>Lisbeth Bastos</b><span>OAB/DF 13.810</span></div>
-      <div class="plaque p-fra rv rv-l" style="--d:12"><b>Francisco Barros</b><span>Juiz do Trabalho aposentado · OAB/DF 65.935</span></div>
+      <div class="plaque p-fra rv rv-l" style="--d:12"><b>Francisco Barros</b><span>OAB/DF 65.935</span><span class="sub">Juiz do Trabalho aposentado</span></div>
     </div>
   </div>
   <svg class="engr col l" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
