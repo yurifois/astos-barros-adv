@@ -463,8 +463,12 @@ main>section::before,footer::before,.marquee::before{content:"";position:absolut
 main>section.light::before{background-image:url(img/veludo-creme.webp)}
 
 
+.hero.duo{min-height:100svh}
+.hero.duo h2.h1{font-size:clamp(36px,min(4.3vw,7.6vh),68px)}
+.hero.duo h2.h1 .l2{display:block;padding-left:.9em}
+@media (max-width:1024px){.hero.duo h2.h1 .l2{padding-left:0}}
 /* ===== Francisco Barros: centro do hero + seção própria ===== */
-.portrait{justify-content:center}
+.hero:not(.duo) .portrait{justify-content:center}
 .portrait img.fra{height:min(94cqh,124cqw);width:auto;
   -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 99%);mask-image:linear-gradient(180deg,#000 78%,transparent 99%)}
 .plaque.p-fra{right:-6px;bottom:14%;max-width:250px}
@@ -658,6 +662,37 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
   </div>
 </section>
 
+<!-- LISBETH & ISABELA -->
+<section class="hero duo" id="socias">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow box rv" style="--d:0">Lisbeth Bastos &amp; Isabela Bueno</p>
+      <h2 class="split h1" style="margin-top:34px">Clareza jurídica para <span class="l2"><em>decisões que importam.</em></span></h2>
+      <svg class="orn rv" style="--d:6" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="lead rv" style="--d:7">Lisbeth Bastos, com mais de 30 anos de advocacia, e Isabela Bueno orientam pessoas, famílias, empresas e produtores rurais — do Direito Civil ao Agronegócio e ao Bancário — com escuta atenta, estratégia e presença do início ao fim.</p>
+      <div class="ctas rv" style="--d:8">
+        <a class="btn mag" href="https://wa.me/5561984011331?text=Ol%C3%A1%2C%20Dra.%20Lisbeth.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Falar com o escritório <svg><use href="#arrow"/></svg></a>
+        <a class="btn ghost mag" href="#atuacao">Áreas de atuação</a>
+      </div>
+      <div class="hero-meta rv" style="--d:9">
+        <div><b><span class="count" data-to="30">0</span>+</b><span>anos de prática</span></div>
+        <div><b><span class="count" data-to="9">0</span></b><span>frentes do Direito</span></div>
+        <div><b>DF</b><span>presencial e online</span></div>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="halo"></div>
+      <svg class="arc" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="262"/></svg>
+      <img class="isa" src="img/isabela-hero.webp" alt="Isabela Bueno, advogada, de camisa branca e braços cruzados" width="1178" height="2001" loading="lazy" data-depth="7">
+      <img class="lis" src="img/lisbeth-hero.webp" alt="Lisbeth Bastos, advogada, de terno escuro e colar de pérolas" width="1000" height="2001" loading="lazy" data-depth="14">
+      <div class="plaque p-isa rv rv-l" style="--d:11"><b>Isabela Bueno</b><span>OAB 29.289</span></div>
+      <div class="plaque rv rv-r" style="--d:10"><b>Lisbeth Bastos</b><span>OAB/DF 13.810</span></div>
+    </div>
+  </div>
+  <svg class="engr col l" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
+  <svg class="engr col r" viewBox="0 0 220 900" aria-hidden="true"><use href="#col"/></svg>
+</section>
+
 <!-- AREAS -->
 <section class="pad light" id="atuacao">
   <svg class="engr scale" viewBox="0 0 400 300" aria-hidden="true" style="top:22%"><use href="#scale"/></svg>
@@ -765,7 +800,7 @@ main>section.light::before{background-image:url(img/veludo-creme.webp)}
       <p class="rv" style="--d:3">Presente nos debates da advocacia do Distrito Federal, alia experiência técnica a um atendimento próximo e humano: cada cliente é recebido pessoalmente, ouvido com atenção e acompanhado de perto.</p>
       <div class="stats rv" style="--d:4">
         <div><b><span class="count" data-to="30">0</span>+</b><span>anos de experiência</span></div>
-        <div><b><span class="count" data-to="8">0</span></b><span>áreas no escritório</span></div>
+        <div><b><span class="count" data-to="9">0</span></b><span>áreas no escritório</span></div>
         <div><b>1:1</b><span>atendimento pessoal</span></div>
       </div>
       <div class="values rv" style="--d:5"><span>Ética</span><span>Sigilo</span><span>Transparência</span><span>Escuta</span><span>Estratégia</span></div>
